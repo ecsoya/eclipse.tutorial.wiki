@@ -17,4 +17,4 @@ Eclipse分为好多个版本，可以提供不同的功能给各种类型的开�
 ### 3. Hello World
 下载好了Eclipse，接下来就是Hello World了。
 找到解压好的文件，打开Eclipse的根目录，找到eclipse.exe，双击运行，指定一个工作空间（workspace）。
-
+    工作空间（workspace）是一个目录，在eclipse中的一些常用设置或是默认的工程和文件都会存储在这里。
