@@ -28,4 +28,5 @@ Eclipse分为好多个版本，可以提供不同的功能给各种类型的开�
 一个RCP的例子就建好了，那么问题来了，怎么运行呢？
 打开刚刚创建的project的`MANIFEST.MF`文件，找到`Testing`，点击`Launch an Eclipse Application`
 **[[images/home_launch_rcp.png]]**
+
 大功告成！
