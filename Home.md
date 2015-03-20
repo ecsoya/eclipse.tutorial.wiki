@@ -24,3 +24,8 @@ Eclipse分为好多个版本，可以提供不同的功能给各种类型的开�
 ### 4. 先来几个插件的例子瞧瞧吧
 New --> Plug-in Project --> <输入名字> --> Rich Client Platform （选择Yes）-->
 **[[images/home_create_rcp.png]]**
+然后点击Next或Finish完成。
+一个RCP的例子就建好了，那么问题来了，怎么运行呢？
+打开刚刚创建的project的MANIFEST.MF文件，找到Testing，点击Launch an Eclipse Application
+**[[images/home_launch_rcp.png]]**
+大功告成！
