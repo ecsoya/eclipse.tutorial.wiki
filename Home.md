@@ -21,4 +21,6 @@ Eclipse分为好多个版本，可以提供不同的功能给各种类型的开�
 
 然后，写一个Hello World试试吧！
 
-
+### 4. 先来几个插件的例子瞧瞧吧
+New --> Plug-in Project --> <输入名字> --> Rich Client Platform （选择Yes）-->
+**[[images/home_create_rcp.png]]**
