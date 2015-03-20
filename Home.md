@@ -8,4 +8,4 @@ The Eclipse IDE is provided in different flavors. While you can install the nece
 
 Browse to the [Eclipse download site](http://www.eclipse.org/downloads) and download the Eclipse Standard package.
 
-**![Choose this one](images/home_download_eclipse.png)**
+**[[images/home_download_eclipse.png]]**
