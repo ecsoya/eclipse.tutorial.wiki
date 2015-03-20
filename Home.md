@@ -9,8 +9,8 @@ Eclipse是一款非常优秀的IDE，更多的我们是用来开发Java程序。
 要学习Eclipse插件开发，就必须先对Eclipse有个基本的认识。
 
 ### 3. Eclipse下载与安装
-The Eclipse IDE is provided in different flavors. While you can install the necessary tools in any Eclipse package, it is typically easier to download the Eclipse Standard edition which contains all necessary tools.
+Eclipse分为好多个版本，可以提供不同的功能给各种类型的开发人员。学习插件开发，你可以下载基本版或是RCP/RAP开发版本。
 
-Browse to the [Eclipse download site](http://www.eclipse.org/downloads) and download the Eclipse Standard package.
+首先，打开 [Eclipse官网](http://www.eclipse.org/downloads)去下载Eclipse for RCP and RAP Developers, 如下图：
 
 **[[images/home_download_eclipse.png]]**
