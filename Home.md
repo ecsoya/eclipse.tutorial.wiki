@@ -1,1 +1,1 @@
-Welcome to the eclipse.tutorial wiki!
+Welcome to the Eclipse Plug-in Development Tutorial wiki!
