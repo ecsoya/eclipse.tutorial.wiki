@@ -1,6 +1,5 @@
 [Eclipse Plug-in Development Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki)
 * [Standard Widget Toolkit Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Standard-Widget-Toolkit-(SWT))
-
     * [Widgets Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/SWT-Widgets)
         * [Label Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Label-Tutorial)
         * [Button Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Button-Tutorial)
@@ -15,3 +14,6 @@
 * [JFace Tutorial] (https://github.com/ecsoya/eclipse.tutorial/wiki/JFace-Tutorial)
     * [JFace Viewers Tutorial] (https://github.com/ecsoya/eclipse.tutorial/wiki/JFace-Viewers-Tutorial)
     * [JFace Dialogs Tutorial] (https://github.com/ecsoya/eclipse.tutorial/wiki/JFace-Dialogs-Tutorial)
+* [Plug-in Development Tutorial] (https://github.com/ecsoya/eclipse.tutorial/wiki/Plug-in-Development-Tutorial)
+    * [Views Tutorial] (https://github.com/ecsoya/eclipse.tutorial/wiki/Views-Tutorial)
+    * [Editors Tutorial] (https://github.com/ecsoya/eclipse.tutorial/wiki/Editors-Tutorial)
