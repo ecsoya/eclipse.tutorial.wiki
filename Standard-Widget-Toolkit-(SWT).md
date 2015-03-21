@@ -14,19 +14,19 @@ SWT最大的特点是它不但能运行在多种操作系统（Windows， Mac OS
     public class HelloWorld {
     
     	public static void main(String[] args) {
-		Display display = new Display();
-		Shell shell = new Shell(display);
+            Display display = new Display();
+            Shell shell = new Shell(display);
 		
-		shell.setText("Hello World");
-		shell.setSize(300, 200);
-		shell.open();
+            shell.setText("Hello World");
+	    shell.setSize(300, 200);
+   	    shell.open();
 		
-		while(!shell.isDisposed()){
-			if (!display.readAndDispatch()){
-				display.sleep();
-			}
+	    while(!shell.isDisposed()){
+	        if (!display.readAndDispatch()){
+		    display.sleep();
 		}
-		display.dispose();
+	    }
+	    display.dispose();
         }
 
     }
