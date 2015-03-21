@@ -33,4 +33,4 @@ SWT最大的特点是它不但能运行在多种操作系统（Windows， Mac OS
 
 运行起来的效果如下：
 
-**[[images/swt_helloworld.png]]**
+**[[images/swt_helloworld.tiff]]**
