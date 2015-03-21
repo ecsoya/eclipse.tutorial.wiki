@@ -15,4 +15,44 @@ SWT中的控件，除了`Shell`，所有的控件的实例化都要有一个父�
     new Button(parent, SWT.CHECK); //复选框
     new Button(parent, SWT.RADIO|SWT.BORDER); //单选框
 
+注：容器类常用的有两个Composite和Group，Group是一个可以设置抬头标题的容器。其它的一些都是从Composite中衍生而来的。
+
 ### 2. 事件添加与处理
+
+SWT中所有的控件都可以添加事件监听，比如鼠标点击，键盘按下等等。而添加的方法也很简单，比如我想添加对按钮的选择事件，可以用以下代码：
+
+       Button button = new Button(shell, SWT.NONE);
+       //方法一
+       button.addListener(SWT.Selection, new Listener() {
+			
+			@Override
+			public void handleEvent(Event event) {
+				//TODO: add your codes here
+			}
+		});
+		//方法二
+		button.addSelectionListener(new SelectionListener() {
+			
+			@Override
+			public void widgetSelected(SelectionEvent e) {
+				// TODO add your codes here
+				
+			}
+			
+			@Override
+			public void widgetDefaultSelected(SelectionEvent e) {
+				// TODO add your codes here
+				
+			}
+		});
+		//方法三
+		button.addSelectionListener(new SelectionAdapter() {
+			@Override
+			public void widgetSelected(SelectionEvent e) {
+				super.widgetSelected(e);
+				//add your codes here
+			}
+		});
+
+上述代码中的三种添加事件的方法，你如果仔细研究一下代码，其实是一样的。SelectionAdapter类是SelectionListener接口的一个空的实现而已。而addSelectionListener()方法里面本身就是调用addListener(int eventType, Listener)来实现的。
+
