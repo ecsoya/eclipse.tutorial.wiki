@@ -68,7 +68,12 @@ SWT最大的特点是它不但能运行在多种操作系统（Windows， Mac OS
 ### 3. 怎么应用SWT？
 
 说了这么多，究竟SWT怎么用呢？
+
 1. 在普通的`Java Project`可以用。
 
 很简单，在`eclipse`的安装目录下的`plugins`中找到`SWT`的相关`jar`包，然后添加到你的`Java Project`的`Classpath`中就可以用了。
 比如:`org.eclipse.swt.win32.win32.x86_64_3.103.2.v20150203-1351.jar`就是Windows x64操作系统中eclipse 4.4.2中的一个`jar`包。
+
+2. 在eclipse插件工程（Plug-in Project）中使用
+
+打开`Plug-in Project`的`MANIFEST.MF`文件，在依赖项（`Dependencies`）中加入`org.eclipse.swt`或`org.eclipse.ui`即可。实际上`org.eclipse.ui`会加入很多其它的`jar`包，包括`JFace`等。
