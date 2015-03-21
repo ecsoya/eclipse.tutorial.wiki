@@ -54,5 +54,5 @@ SWT中所有的控件都可以添加事件监听，比如鼠标点击，键盘�
 			}
 		});
 
-上述代码中的三种添加事件的方法，你如果仔细研究一下代码，其实是一样的。SelectionAdapter类是SelectionListener接口的一个空的实现而已。而addSelectionListener()方法里面本身就是调用addListener(int eventType, Listener)来实现的。
+上述代码中的三种添加事件的方法，你如果仔细研究一下代码，其实是一样的。`SelectionAdapter`类是`SelectionListener`接口的一个空的实现而已。而`addSelectionListener()`方法里面本身就是调用`addListener(int eventType, Listener)`来实现的。
 
