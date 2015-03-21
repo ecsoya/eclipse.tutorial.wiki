@@ -1,6 +1,6 @@
 ## SWT Tutorial
 
-SWT是eclipse中用来开发界面的核心组件。它提供了按钮（Button），文本（Text），标签（Label）等等的基本组建，也拥有很多的布局管理（Layout Management）和事件处理机制（Event Handlers）。
+SWT是eclipse中用来开发界面的核心组件。它提供了按钮（Button），文本（Text），标签（Label）等等的基本组件，也拥有很多的布局管理（Layout Management）和事件处理机制（Event Handlers）。
 
 SWT最大的特点是它不但能运行在多种操作系统（Windows， Mac OS及Linux），而且它的实现都是尽可能的应用JNI调用操作系统本地的API，所以生成的界面跟操作系统的风格比较接近。
 
