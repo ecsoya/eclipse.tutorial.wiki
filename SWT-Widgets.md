@@ -4,7 +4,7 @@ SWT中包含了很多常用的控件，如`Button`，`Text`，`Menu`等等。你
 
 **[[images/image_swt_widgets.png]]**
 
-### 1. 创建和添加
+### 1. 控件（Control）的创建和添加
 
 SWT中的控件，除了`Shell`，所有的控件的实例化都要有一个父容器（`Composite`），实例化之后，这个控件就被自动添加到了父容器中，这点和`swing`不太一样，不需要单独的`add()`方法。除此之外，实例化的时候还有一个`int`类型的`style`值，这个`style`值一般都在`org.eclipse.swt.SWT`类中定义，是用来指定一个控件的不同的外表和风格，通常在控件类的`javadoc`中会注明该控件所有可能的风格，默认情况也可以用`SWT.NONE`来代替。
 
@@ -17,7 +17,7 @@ SWT中的控件，除了`Shell`，所有的控件的实例化都要有一个父�
 
 注：容器类常用的有两个Composite和Group，Group是一个可以设置抬头标题的容器。其它的一些都是从Composite中衍生而来的。
 
-### 2. 事件添加与处理
+### 2. 控件的事件（Event）处理
 
 SWT中所有的控件都可以添加事件监听，比如鼠标点击，键盘按下等等。而添加的方法也很简单，比如我想添加对按钮的选择事件，可以用以下代码：
 
@@ -55,4 +55,20 @@ SWT中所有的控件都可以添加事件监听，比如鼠标点击，键盘�
 		});
 
 上述代码中的三种添加事件的方法，你如果仔细研究一下代码，其实是一样的。`SelectionAdapter`类是`SelectionListener`接口的一个空的实现而已。而`addSelectionListener()`方法里面本身就是调用`addListener(int eventType, Listener)`来实现的。
+
+### 3. 容器（Composite）的布局（Layout）管理
+
+和`swing`类似，`SWT`也提供了一些标准的布局管理器。默认情况下，`layout`为空，也就是说`Composite`中的每一个元素都要手动的给设置位置和大小，否则默认的位置和大小都为空，则显示不出来。
+
+* `FillLayout`: 所有的控件都会从水平或垂直方向挤占空间，并且平均分配大小。
+* `RowLayout`: 所有的控件自动排列到一行或一列。
+* `GridLayout`: 所有的控件一次放在格子里。
+* `FormLayout`: 所有的控件根据设置的相关性来排列，设置较为复杂。
+
+
+### 4. SWT示例和代码
+
+* [Snippets](http://www.eclipse.org/swt/snippets/)
+* [Examples](http://www.eclipse.org/swt/examples.php)
+
 
