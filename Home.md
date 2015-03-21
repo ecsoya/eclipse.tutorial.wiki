@@ -37,3 +37,5 @@ RCP（Rich Client Platform），简单来说就是eclipse核心组件与一些�
 
 ### 6. Eclipse UI
 Eclipse3.x及以下的版本中界面主要是通过SWT和JFace来实现的，Eclipse4之后的版本，逐渐加入了Java FX实现，不过要学习eclipse插件开发，就必须先对SWT和Jface有个系统的学习。接下来的章节我们就从SWT开始。
+
+[Standard Widget Toolkit](https://github.com/ecsoya/eclipse.tutorial/wiki/Standard-Widget-Toolkit-(SWT))
