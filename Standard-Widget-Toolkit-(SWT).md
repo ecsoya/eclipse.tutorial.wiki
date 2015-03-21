@@ -80,4 +80,4 @@ SWT最大的特点是它不但能运行在多种操作系统（Windows， Mac OS
 
 So easy? 没错，赶紧试试上面的Hello World吧！
 
-[SWT Widgets](https://github.com/ecsoya/eclipse.tutorial/wiki/SWT-Widgets)
+接下来请看[SWT Widgets](https://github.com/ecsoya/eclipse.tutorial/wiki/SWT-Widgets)
