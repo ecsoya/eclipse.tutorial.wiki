@@ -64,3 +64,11 @@ SWT最大的特点是它不但能运行在多种操作系统（Windows， Mac OS
 2. `display.readAndDispatch()`：read，读，dispatch，分发，没错，这句说的就是Display的重要功能，事件处理。因为SWT本身没有提供对各个组件的事件的监听，它是通过Display和本地系统建立一套循环监听的机制，当有任何事件（键盘，鼠标，触摸屏等）发生时，系统会第一时间把这些事件传递给Display，然后由Display分发到各个SWT控件中。
 而当前这段语句，就是在判断，Display是否在进行事件的读写和分发。
 3. `display.sleep()`：sleep，睡吗？没错，没事了就休息一会吧，不然老占用系统资源也不太地道。
+
+### 3. 怎么应用SWT？
+
+说了这么多，究竟SWT怎么用呢？
+1. 在普通的`Java Project`可以用。
+
+很简单，在`eclipse`的安装目录下的`plugins`中找到`SWT`的相关`jar`包，然后添加到你的`Java Project`的`Classpath`中就可以用了。
+比如:`org.eclipse.swt.win32.win32.x86_64_3.103.2.v20150203-1351.jar`就是Windows x64操作系统中eclipse 4.4.2中的一个`jar`包。
