@@ -8,26 +8,26 @@ SWT最大的特点是它不但能运行在多种操作系统（Windows， Mac OS
 我们先来一个HelloWolrd看看吧。
 
 
-`import org.eclipse.swt.widgets.Display;`
-`import org.eclipse.swt.widgets.Shell;`
+    import org.eclipse.swt.widgets.Display;
+    import org.eclipse.swt.widgets.Shell;
 
-`public class HelloWorld {`
-
-	`public static void main(String[] args) {`
-		`Display display = new Display();`
-		`Shell shell = new Shell(display);`
+    public class HelloWorld {
+    
+    	public static void main(String[] args) {
+		Display display = new Display();
+		Shell shell = new Shell(display);
 		
-		`shell.setText("Hello World");`
-		`shell.setSize(300, 200);`
-		`shell.open();`
+		shell.setText("Hello World");
+		shell.setSize(300, 200);
+		shell.open();
 		
-		`while(!shell.isDisposed()){`
-			`if (!display.readAndDispatch()){`
-				`display.sleep();`
-			`}`
-		`}`
-		`display.dispose();`
-	`}`
+		while(!shell.isDisposed()){
+			if (!display.readAndDispatch()){
+				display.sleep();
+			}
+		}
+		display.dispose();
+	}
 
-`}`
+    }
 
