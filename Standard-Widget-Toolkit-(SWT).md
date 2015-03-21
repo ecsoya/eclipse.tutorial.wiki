@@ -27,7 +27,7 @@ SWT最大的特点是它不但能运行在多种操作系统（Windows， Mac OS
 			}
 		}
 		display.dispose();
-	}
+        }
 
     }
 
