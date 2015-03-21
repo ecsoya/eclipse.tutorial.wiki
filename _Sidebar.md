@@ -1,1 +1,2 @@
 [Eclipse Plug-in Development Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki)
+* [Standard Widget Toolkit Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Standard-Widget-Toolkit-(SWT))
