@@ -35,5 +35,10 @@ SWT最大的特点是它不但能运行在多种操作系统（Windows， Mac OS
 
 **[[images/image_swt_helloworld.png]]**
 
-**[[images/home_create_rcp.png]]**
+我们来简单看一下这个例子，一个窗口，标题为“Hello World”，大小为300x200.
+再来看一下代码，总共有两个对象，`Display`和`Shell`。然后对`Shell`进行了几个操作：
+    shell.setText("Hello World"); //设置窗口的标题
+    shell.setSize(300, 200); //设置窗口的大小
+    shell.open();//打开窗口
+
 
