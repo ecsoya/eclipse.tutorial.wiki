@@ -48,3 +48,19 @@ SWT最大的特点是它不但能运行在多种操作系统（Windows， Mac OS
 `org.eclipse.swt.widgets.Display`和`org.eclipse.swt.widgets.Shell`是SWT应用程序中最关键的两个组件。通过上面的例子应该清楚，`Shell`就相当于一个窗口。而`Display`呢，是用来管理SWT应用程序的最核心组件，所有的事件的监听，字体，颜色，图片等资源的创建和销毁以及多线程的处理，UI线程和非UI线程的交互等等，都离不开`Display`。
 
 在每一个SWT的应用程序中，都至少有一个`Display`对象和一个`Shell`对象。
+
+在上面的例子中，我们还看到下面一段代码：
+
+	        while(!shell.isDisposed()){
+	            if (!display.readAndDispatch()){
+		            display.sleep();
+		        }
+	        }
+	        display.dispose();
+   
+这些代码是用来做什么的呢？
+
+1. `shell.isDisposed()`和`display.dispose()`：dispose，销毁？yes，SWT中创建的所有组件，用完之后是需要销毁的，而且一旦销毁了，就不能再使用了。啊？每个组件都要销毁，那我有那么多按钮啊，文本啊什么的，都要一个一个来销毁吗？no，也没有那么复杂，只要把最底层的那个容器（Composite）销毁就好了。
+2. `display.readAndDispatch()`：read，读，dispatch，分发，没错，这句说的就是Display的重要功能，事件处理。因为SWT本身没有提供对各个组件的事件的监听，它是通过Display和本地系统建立一套循环监听的机制，当有任何事件（键盘，鼠标，触摸屏等）发生时，系统会第一时间把这些事件传递给Display，然后由Display分发到各个SWT控件中。
+而当前这段语句，就是在判断，Display是否在进行事件的读写和分发。
+3. `display.sleep()`：sleep，睡吗？没错，没事了就休息一会吧，不然老占用系统资源也不太地道。
