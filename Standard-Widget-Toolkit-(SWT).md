@@ -18,7 +18,7 @@ SWT最大的特点是它不但能运行在多种操作系统（Windows， Mac OS
             Shell shell = new Shell(display);
 	        shell.setText("Hello World");
 	        shell.setSize(300, 200);
-   	        shell.open();
+	        shell.open();
 		
 	        while(!shell.isDisposed()){
 	            if (!display.readAndDispatch()){
