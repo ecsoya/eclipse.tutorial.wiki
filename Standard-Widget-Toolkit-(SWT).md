@@ -45,4 +45,6 @@ SWT最大的特点是它不但能运行在多种操作系统（Windows， Mac OS
 
 ### 2. Display 和 Shell
 
+`org.eclipse.swt.widgets.Display`和`org.eclipse.swt.widgets.Shell`是SWT应用程序中最关键的两个组件。通过上面的例子应该清楚，`Shell`就相当于一个窗口。而`Display`呢，是用来管理SWT应用程序的最核心组件，所有的事件的监听，字体，颜色，图片等资源的创建和销毁以及多线程的处理，UI线程和非UI线程的交互等等，都离不开`Display`。
 
+在每一个SWT的应用程序中，都至少有一个`Display`对象和一个`Shell`对象。
