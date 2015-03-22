@@ -1,1 +1,1 @@
- Soyatec(http://www.soyatec.com）Eclipse Plug-in and RCP Tutorials
+[Soyatec](http://www.soyatec.com) Eclipse Plug-in and RCP Tutorials
