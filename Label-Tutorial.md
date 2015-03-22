@@ -28,9 +28,19 @@ Label提供了三种对齐的方式：左对齐（`SWT.LEFT`）,居中对齐（`
 
 设置方法有两种:
   1. 在创建的时候，加到style中，比如：
-    Label label = new Label(shell, SWT.CENTER);
+
+        Label label = new Label(shell, SWT.CENTER);
+
   2. 通过调用setAlignment()方法。
-    Label label = new Label(shell, SWT.NONE);
-    label.setAlignment(SWT.CENTER);
+
+        Label label = new Label(shell, SWT.NONE);
+        label.setAlignment(SWT.CENTER);
+
+来个完整的例子：
+
+
+上图：
+
+
 
 ### 4. 文本自动换行（Wrap）
