@@ -122,3 +122,5 @@ Label提供了三种对齐的方式：左对齐（`SWT.LEFT`）,居中对齐（`
 **[[images/image_swt_label_4.png]]**
 
 一目了然吧？
+
+Label的基本内容就这些，如果想了解更多的关于设置颜色，字体等其它属性的相关内容，请看[下面的内容](https://github.com/ecsoya/eclipse.tutorial/wiki/Common-Properties-Tutorial)
