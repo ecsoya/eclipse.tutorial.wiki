@@ -22,3 +22,15 @@
 很简单吧？没错，两点:
   1. `SWT.SEPARATOR`；
   2. `SWT.HORIZONTAL`或`SWT.VERTICAL`，顾名思义，分割线的方向。
+
+### 3. 文本或图片的对齐（Alignment）
+Label提供了三种对齐的方式：左对齐（`SWT.LEFT`）,居中对齐（`SWT.CENTER`）和右对齐（`SWT.RIGHT`），默认为左对齐。
+
+设置方法有两种:
+  1. 在创建的时候，加到style中，比如：
+    Label label = new Label(shell, SWT.CENTER);
+  2. 通过调用setAlignment()方法。
+    Label label = new Label(shell, SWT.NONE);
+    label.setAlignment(SWT.CENTER);
+
+### 4. 文本自动换行（Wrap）
