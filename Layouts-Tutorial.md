@@ -15,7 +15,8 @@
 
 `SWT`中提供了一些标准的`Layout`类，当然，你也可以自定义一些`Layout`，但所有的`Layout`都必须继承自`org.eclipse.swt.widgets.Layout`类。
 
-先看看SWT中的标准的Layout吧：
+***
+先看看SWT中的标准的Layout吧：`org.eclipse.swt.layout.*`
 
 ### 1. FillLayout
 
@@ -25,7 +26,7 @@
 
 ### 4. FormLayout
 
-
+***
 参考资料：
 
 * [Understanding Layouts](http://www.eclipse.org/articles/article.php?file=Article-Understanding-Layouts/index.html)
