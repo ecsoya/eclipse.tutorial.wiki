@@ -4,6 +4,15 @@
 
 **[[images/GeneralTerms.jpg]]**
 
+`这张图详细的描述了Composite（图上是一个TabFolder）的位置相关的属性。`
+  * `location：这个Composite的位置`。
+  * `clientArea：这个Composite用来放置子控件的区域`。
+  * `trim：这个控件用来放置抬头或标题的区域（普通的Composite没有此区域，像Shell，Group，TabFolder这些Composite都有）`。
+  * `horizontal margin：水平方向的留白区域，左右两边都有，并且相同。`
+  * `vertical margin`：垂直方向的留白区域，上下两边都有，并且相同。`
+  * `horizontal spacing：水平方向上两个相邻控件之间的留白区域。`
+  * `vertical spacing：垂直方向上两个相邻控件之间的留白区域。`
+
 `SWT`中提供了一些标准的`Layout`类，当然，你也可以自定义一些`Layout`，但所有的`Layout`都必须继承自`org.eclipse.swt.widgets.Layout`类。
 
 先看看SWT中的标准的Layout吧：
