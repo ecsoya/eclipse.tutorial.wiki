@@ -2,7 +2,7 @@
 
 既然说了控件的位置和大小，有一张图你一定会感兴趣：
 
-
+**[[images/GeneralTerms.jpg]]**
 
 `SWT`中提供了一些标准的`Layout`类，当然，你也可以自定义一些`Layout`，但所有的`Layout`都必须继承自`org.eclipse.swt.widgets.Layout`类。
 
