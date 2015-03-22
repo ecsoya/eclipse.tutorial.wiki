@@ -18,3 +18,5 @@
     new Label(shell, SWT.SEPARATOR | SWT.VERTICAL);
 
 **[[images/image_swt_label_2.png]]**
+
+很简单吧？没错，两点:1. `SWT.SEPARATOR`；2. `SWT.HORIZONTAL`或`SWT.VERTICAL`，顾名思义，分割线的方向。
