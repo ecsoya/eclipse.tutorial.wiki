@@ -4,17 +4,25 @@
 
     setBackground(color); 
 
+关于`Color`的详细定义，请参考[Resource Management](https://github.com/ecsoya/eclipse.tutorial/wiki/Resource-Management-Tutorial)。
+
 ### 2. 设置前景色（Foreground Color）
 
     setForeground(color);
+
+关于`Color`的详细定义，请参考[Resource Management](https://github.com/ecsoya/eclipse.tutorial/wiki/Resource-Management-Tutorial)。
 
 ### 3. 设置字体（Font）
 
     setFont(font);
 
+关于`Font`的详细定义，请参考[Resource Management](https://github.com/ecsoya/eclipse.tutorial/wiki/Resource-Management-Tutorial)。
+
 ### 4. 设置背景图片（Background Image）
 
     setBackgroundImage(image);
+
+关于`Image`的详细定义，请参考[Resource Management](https://github.com/ecsoya/eclipse.tutorial/wiki/Resource-Management-Tutorial)。
 
 ### 5. 设置可见性（Visible）
 
@@ -31,4 +39,3 @@
 ### 8. 设置方向（Orientation）
 
     setOrientation(SWT.LEFT_TO_RIGHT|SWT.RIGHT_TO_LEFT);
-
