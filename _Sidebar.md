@@ -25,6 +25,7 @@
         * [Tray Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Tray-Tutorial)
         * [Link Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Link-Tutorial)
         * [Browser Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Browser-Tutorial)
+        * [Common Properties Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Common-Properties-Tutorial)
     * [Components Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Components-Tutorial)
         * [Composite Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Tracker-Tutorial)
         * [Canvas Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Canvas-Tutorial)
