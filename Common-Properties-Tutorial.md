@@ -1,15 +1,34 @@
+前面我们已经说过，SWT的控件都是通过JNI调用系统资源的方式创建的，里面的大多数控件都能够设置和系统的UI控件极为相似的风格和属性。但也有个别的控件，由于系统的开放程度，某些属性会受限。这一篇主要讲一些控件的基本属性。
+
 ### 1. 设置背景色（Background Color）
+
+    setBackground(color); 
 
 ### 2. 设置前景色（Foreground Color）
 
+    setForeground(color);
+
 ### 3. 设置字体（Font）
+
+    setFont(font);
 
 ### 4. 设置背景图片（Background Image）
 
+    setBackgroundImage(image);
+
 ### 5. 设置可见性（Visible）
+
+    setVisible(true|false);
 
 ### 6. 设置可用性（Enable）
 
+    setEnable(true|false);
+
 ### 7. 设置菜单（Popup Menu）
 
+    setMenu(menu);
+
 ### 8. 设置方向（Orientation）
+
+    setOrientation(SWT.LEFT_TO_RIGHT|SWT.RIGHT_TO_LEFT);
+
