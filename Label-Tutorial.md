@@ -129,4 +129,6 @@ Label的基本内容就这些。
 
   * 如果想了解更多的关于`Layout`和`LayoutData`的相关内容，请移步至[布局管理器](https://github.com/ecsoya/eclipse.tutorial/wiki/Layouts-Tutorial)
 
-  * 下一篇：[Button Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Button-Tutorial)
+***
+
+下一篇：[Button Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Button-Tutorial)
