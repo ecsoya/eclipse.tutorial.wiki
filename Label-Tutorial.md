@@ -89,6 +89,35 @@ Label提供了三种对齐的方式：左对齐（`SWT.LEFT`）,居中对齐（`
 遇到比较长分文本，而标签的宽度又不够时怎么办？别着急，可以试试自动换行（SWT.WRAP）。
 请看下面的例子：
 
+        Display display = new Display();
+		Shell shell = new Shell(display);
+
+		shell.setText("Label Wrap Tutorial");
+		shell.setSize(300, 200);
+
+		shell.setLayout(new GridLayout(2, true));
+
+		Label noWrapLabel = new Label(shell, SWT.BORDER);
+		noWrapLabel.setText("This is a long Text on label, but no WRAP style set.");
+		noWrapLabel.setLayoutData(new GridData(GridData.FILL_HORIZONTAL
+				| GridData.GRAB_HORIZONTAL));
+		
+		Label wrapLabel = new Label(shell, SWT.WRAP | SWT.BORDER);
+		wrapLabel.setText("This is a long Text on label, and the WRAP style is set.");
+		wrapLabel.setLayoutData(new GridData(GridData.FILL_HORIZONTAL
+				| GridData.GRAB_HORIZONTAL));
+
+
+		shell.open();
+
+		while (!shell.isDisposed()) {
+			if (!display.readAndDispatch()) {
+				display.sleep();
+			}
+		}
+		display.dispose();
 
 如图：
+
+**[[images/image_swt_label_4.png]]**
 
