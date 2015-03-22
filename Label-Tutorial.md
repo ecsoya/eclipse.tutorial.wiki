@@ -8,3 +8,13 @@
     imageLabel.setImage(display.getSystemImage(SWT.ICON_QUESTION));
 
 **[[images/image_swt_label_1.png]]**
+
+**Tips**: 
+  1. `一个Label，不能同时显示文本和图片，只能二选一。`
+  2. `SWT.BORDER, 是指给Label定义了一个边框（Border）。` 
+
+### 2. 分割线（Separator）
+    new Label(shell, SWT.SEPARATOR | SWT.HORIZONTAL);
+    new Label(shell, SWT.SEPARATOR | SWT.VERTICAL);
+
+**[[images/image_swt_label_2.png]]**
