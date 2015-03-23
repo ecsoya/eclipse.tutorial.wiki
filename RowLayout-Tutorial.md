@@ -1,4 +1,4 @@
-所有的控件按行或列排列。
+简介：`所有的控件按行或列排列`。
 
 参数说明：
   * type：SWT.HORIZONTAL或SWT.VERTICAL，FillLayout的类型，默认值为SWT.HORIZONTAL(水平方向或按行排列)。
@@ -14,3 +14,7 @@
   * center：
   * pack：
   * spacing：相邻的两个控件之间的距离，默认值为3。
+
+参数设置效果：
+
+**[[images/image_swt_rowlayout.gif]]**
