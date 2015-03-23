@@ -1,4 +1,4 @@
-简介：`所有的控件按行或列排列`。
+> 简介：`所有的控件按行或列排列`。
 
 参数说明：
   * type：SWT.HORIZONTAL或SWT.VERTICAL，FillLayout的类型，默认值为SWT.HORIZONTAL(水平方向或按行排列)。
