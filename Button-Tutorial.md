@@ -94,5 +94,6 @@
 
 ***
 
+上一篇：[Label Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Label-Tutorial)
 下一篇：[Text Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Text-Tutorial)
    
