@@ -94,5 +94,5 @@
 
 ***
 
-下一篇：[Button Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Button-Tutorial)
+下一篇：[Text Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Text-Tutorial)
    
