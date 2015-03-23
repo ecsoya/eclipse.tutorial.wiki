@@ -57,7 +57,7 @@
 
 ### 需要注意的问题：
 
-1. `Wrap（SWT.WRAP）属性，此属性对Arrow（SWT.ARROW）无效。它是用来对Button的长文本进行自动换行的。`
+1. `Wrap（SWT.WRAP）属性，此属性对Arrow（SWT.ARROW）无效。它是用来对Button的长文本进行自动换行的,详细可参考上一篇`[Label Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Label-Tutorial)。
 2. `对Arrow（SWT.ARROW）来说，可以通过SWT.LEFT,SWT.RIGHT,SWT.TOP和SWT.BOTTOM来设置箭头的方向。`
 3. `对于除Arrow（SWT.ARROW）的按钮来说，可以通过SWT.LEFT,SWT.RIGHT和SWT.CENTER来设置图片和文本的对齐位置。`
 4. `对于CheckBox（SWT.CHECK），RadioBox（SWT.RADIO）和Toggle（SWT.TOOGLE）三个按钮来说，我们可以通过setSelection(true|false)来设置他们的选择状态和通过getSelection()来读取他们的选择状态。`
