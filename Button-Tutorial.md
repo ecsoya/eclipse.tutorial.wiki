@@ -66,4 +66,27 @@
 
 1. 选择事件（Selection）：
 
+        final Label label = new Label(shell, SWT.WRAP);
+		label.setLayoutData(new GridData(GridData.FILL_BOTH
+				| GridData.GRAB_HORIZONTAL | GridData.GRAB_VERTICAL));
+		// Button
+		final Button button = new Button(shell, SWT.PUSH);
+		button.setText("Button");
+		button.addSelectionListener(new SelectionListener() {
+
+			@Override
+			public void widgetSelected(SelectionEvent e) {
+				label.setText(label.getText() + "\n"+"Button Pressed: " );
+			}
+
+			@Override
+			public void widgetDefaultSelected(SelectionEvent e) {
+			}
+		});
+		
+效果如下：
+
+**[[images/image_swt_button2.png]]**
+
+
    
