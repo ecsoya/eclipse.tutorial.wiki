@@ -7,6 +7,7 @@
   * `spacing：相邻两个控件之间的距离，默认为0。`
   
 看图，理解一切：
+
 **[[images/image_swt_filllayout.gif]]**
 
 
