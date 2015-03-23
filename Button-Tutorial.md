@@ -1,9 +1,9 @@
 `org.eclipse.swt.widgets.Button`类能创建五种类型的按钮，他们分别是：
-  * 按钮（Button）：SWT.PUSH
-  * 复选框（CheckBox）：SWT.CHECK
-  * 单选框（RadioBox）：SWT.RADIO
-  * 复选按钮（Toggle）:SWT.TOGGLE
-  * 箭头（Arrow）：SWT.ARROW
+  * 按钮（`Button`）：`SWT.PUSH`
+  * 复选框（`CheckBox`）：`SWT.CHECK`
+  * 单选框（`RadioBox`）：`SWT.RADIO`
+  * 复选按钮（`Toggle`）:`SWT.TOGGLE`
+  * 箭头（`Arrow`）：`SWT.ARROW`
 
 先来一段代码看看它们：
 
@@ -57,10 +57,10 @@
 
 ### 需要注意的问题：
 
-1. Wrap（SWT.WRAP）属性，此属性对Arrow（SWT.ARROW）无效。它是用来对Button的长文本进行自动换行的。
-2. 对Arrow（SWT.ARROW）来说，可以通过SWT.LEFT,SWT.RIGHT,SWT.TOP和SWT.BOTTOM来设置箭头的方向。
-3. 对于除Arrow（SWT.ARROW）的按钮来说，可以通过SWT.LEFT,SWT.RIGHT和SWT.CENTER来设置图片和文本的对齐位置。
-4. 对于CheckBox（SWT.CHECK），RadioBox（SWT.RADIO）和Toggle（SWT.TOOGLE）三个按钮来说，我们可以通过setSelection(true|false)来设置他们的选择状态和通过getSelection()来读取他们的选择状态。
+1. `Wrap（SWT.WRAP）属性，此属性对Arrow（SWT.ARROW）无效。它是用来对Button的长文本进行自动换行的。`
+2. `对Arrow（SWT.ARROW）来说，可以通过SWT.LEFT,SWT.RIGHT,SWT.TOP和SWT.BOTTOM来设置箭头的方向。`
+3. `对于除Arrow（SWT.ARROW）的按钮来说，可以通过SWT.LEFT,SWT.RIGHT和SWT.CENTER来设置图片和文本的对齐位置。`
+4. `对于CheckBox（SWT.CHECK），RadioBox（SWT.RADIO）和Toggle（SWT.TOOGLE）三个按钮来说，我们可以通过setSelection(true|false)来设置他们的选择状态和通过getSelection()来读取他们的选择状态。`
 
 ### 事件监听
 
