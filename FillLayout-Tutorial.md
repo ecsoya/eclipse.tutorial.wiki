@@ -5,3 +5,7 @@
   * `marginWidth：水平方向两边的留白空间，左右两边的大小相同，默认为0。`
   * `marginHeight：垂直方向的两边的留白空间，上下两边的大小相同，默认为0。`
   * `spacing：相邻两个控件之间的距离，默认为0。`
+  
+
+**[[images/image_swt_filllayout.gif]]**
+
