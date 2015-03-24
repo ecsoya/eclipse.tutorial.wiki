@@ -51,9 +51,11 @@ Text是一个允许用户输入文本的控件，org.eclipse.swt.widgets.Text提
 7. `只读的Text，不允许被修改内容，且背景色为灰色。`
 8. `默认情况下，Text是没有边界的，要用SWT.BORDER来显示边界。` 
 
+***
+
 ### 事件监听：
 
-_**DefaultSelection**_：`通过addSelectionListener(SelectionListener)或addListener(SWT.DefaultSelection, Linstener)添加。`
+**1.** _**DefaultSelection**_：`通过addSelectionListener(SelectionListener)或addListener(SWT.DefaultSelection, Linstener)添加。`
   
   触发条件：
   * `单行（SWT.SINGLE）文本框，当键盘的回车键（Enter）按下时触发。`
@@ -115,9 +117,9 @@ _**DefaultSelection**_：`通过addSelectionListener(SelectionListener)或addLis
 
 **[[images/image_swt_text3.png]]**
 
-_**Modify**_：`通过addModifyListener(ModifyListener)或addListener(SWT.Modify, Listener)添加。`
+**2.** _**Modify**_：`通过addModifyListener(ModifyListener)或addListener(SWT.Modify, Listener)添加。`
 
-触发条件，当文本框中的内容发生变化时立即触发。
+触发条件：当文本框中的内容发生变化时立即触发。
 
 		final Text text = new Text(shell, SWT.BORDER);
 		text.addModifyListener(new ModifyListener() {
@@ -129,6 +131,64 @@ _**Modify**_：`通过addModifyListener(ModifyListener)或addListener(SWT.Modify
 			}
 		});
 
-3. Verify：
+**3.** _**Verify**_：`通过addVerifyListener(VerifyListener)或addListener(SWT.Verify, Listener)添加。`
+
+触发条件：当文本框的内容发生变化时立即触发，跟Modify类似，但是它的优先级比Modify高，也就是说如果Verify没有通过，文本框的内容就不会更改，Modify事件也就不会被触发了。这个监听一般用在我们需要输入一些特殊的字符（比如全是数字或全是字母等等）的情况下。
+
+对于VerifyEvent，我们需要知道一下几点信心：
+    
+    * `VerifyEvent.start：文本改变的起始位置。`
+    * `VerifyEvent.end：文本改变的结束位置。`
+    * `VerifyEvent.text：输入的新的文本。`
+    * `VerifyEvent.doit：设置为false，则表明Verify没有通过。`
+
+通过一段示例来加深印象：
+
+		Display display = new Display();
+		Shell shell = new Shell(display);
+
+		shell.setText("Text Modify Tutorial");
+		shell.setSize(300, 200);
+
+		shell.setLayout(new GridLayout());
+
+		final Text result = new Text(shell, SWT.MULTI | SWT.V_SCROLL);
+		result.setLayoutData(new GridData(GridData.FILL_BOTH
+				| GridData.GRAB_HORIZONTAL | GridData.GRAB_VERTICAL));
+
+		final Text text = new Text(shell, SWT.BORDER);
+		text.setLayoutData(new GridData(GridData.FILL_HORIZONTAL
+				| GridData.GRAB_HORIZONTAL));
+		text.addModifyListener(new ModifyListener() {
+
+			@Override
+			public void modifyText(ModifyEvent e) {
+				result.setText(result.getText() + "\nText modified to: "
+						+ text.getText());
+			}
+		});
+		
+		text.addVerifyListener(new VerifyListener() {
+			
+			@Override
+			public void verifyText(VerifyEvent e) {
+				int start = e.start;
+				int end = e.end;
+				String newValue = e.text;
+				result.setText("Replace [" + start +"-" + end + "] to '" + newValue + "'");
+				if ("d".endsWith(newValue)){
+					e.doit = false;
+				}
+			}
+		});
+
+		shell.open();
+
+		while (!shell.isDisposed()) {
+			if (!display.readAndDispatch()) {
+				display.sleep();
+			}
+		}
+		display.dispose();
 
 4. OrientationChange：
