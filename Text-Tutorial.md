@@ -47,5 +47,6 @@ Text是一个允许用户输入文本的控件，org.eclipse.swt.widgets.Text提
 3. `可以给多行（SWT.MULTI）的Text设置水平（SWT.HORIZONTAL）的或垂直的（SWT.VERTICAL）滚动条。`
 4. `文本对齐（Alignment）可以通过SWT.LEFT，SWT.RIGHT和SWT.CENTER来设置。`
 5. `对于搜索框（SWT.SEARCH）可以用SWT.ICON_CANCEL或SWT.ICON_SEARCH来设置图标，但是这要根据系统来定，如Windows就没有此功能。`比如，在MAC下 **[[images/image_swt_text2.png]]**
-6. `只读的Text，不允许被修改内容，且背景色为灰色。`
-7. `默认情况下，Text是没有边界的，要用SWT.BORDER来显示边界。` 
+6. `对于搜索框（SWT.SEARCH）,可以用setMessage()方法来设置提示信息。`
+7. `只读的Text，不允许被修改内容，且背景色为灰色。`
+8. `默认情况下，Text是没有边界的，要用SWT.BORDER来显示边界。` 
