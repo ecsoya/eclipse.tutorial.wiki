@@ -192,4 +192,10 @@ _触发条件_：当文本框的内容发生变化时立即触发，跟Modify类
 		}
 		display.dispose();
 
+_更多示例_：
+  * [verify input (only allow digits)](http://git.eclipse.org/c/platform/eclipse.platform.swt.git/tree/examples/org.eclipse.swt.snippets/src/org/eclipse/swt/snippets/Snippet19.java)
+  * [verify input in a template (YYYY/MM/DD)](http://git.eclipse.org/c/platform/eclipse.platform.swt.git/tree/examples/org.eclipse.swt.snippets/src/org/eclipse/swt/snippets/Snippet179.java)
+  * [verify input using a regular expression](http://git.eclipse.org/c/platform/eclipse.platform.swt.git/tree/examples/org.eclipse.swt.snippets/src/org/eclipse/swt/snippets/Snippet196.java)
+
+
 **4.** _**OrientationChange**_：
