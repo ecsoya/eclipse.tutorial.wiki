@@ -16,10 +16,10 @@
 ***
 上面说了容器（Composite）中的放置控件的区域，那么关于具体的控件，怎么设置位置（position）和大小（size）呢？
 
-  * setLocation(x, y)：设置位置。
-  * setSize(width, height)：设置大小。
-  * setBounds(x, y, widht, height)：设置位置和大小。
-  * computeSize(width, height)：计算出当前控件的最好或首选的大小。里面的参数可以用（SWT.DEFAULT）来代替，也可以给定具体的数值。一般情况下，在使用Layout布局的时候，如果对控件的大小没有具体的说明，都会调用此方法计算控件的大小。
+  * `setLocation(x, y)：设置位置。`
+  * `setSize(width, height)：设置大小。`
+  * `setBounds(x, y, widht, height)：设置位置和大小。`
+  * `computeSize(width, height)：计算出当前控件的最好或首选的大小。里面的参数可以用（SWT.DEFAULT）来代替，也可以给定具体的数值。一般情况下，在使用Layout布局的时候，如果对控件的大小没有具体的说明，都会调用此方法计算控件的大小。`
 
 `SWT`中提供了一些标准的`Layout`类，当然，你也可以自定义一些`Layout`，但所有的`Layout`都必须继承自`org.eclipse.swt.widgets.Layout`类。
 
