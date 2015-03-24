@@ -65,11 +65,5 @@ SWT中所有的控件都可以添加事件监听，比如鼠标点击，键盘�
 
 更多内容请看[Layouts Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Layouts-Tutorial)
 
-### 4. SWT示例和代码
-
-* [Snippets](http://www.eclipse.org/swt/snippets/)
-* [Examples](http://www.eclipse.org/swt/examples.php)
-
-
 上一篇：[SWT](https://github.com/ecsoya/eclipse.tutorial/wiki/Standard-Widget-Toolkit-(SWT))
 下一篇：[Label Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Label-Tutorial)
