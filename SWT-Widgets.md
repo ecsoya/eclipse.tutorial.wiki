@@ -58,11 +58,11 @@ SWT中所有的控件都可以添加事件监听，比如鼠标点击，键盘�
 
 和`swing`类似，`SWT`也提供了一些标准的布局管理器。默认情况下，`layout`为空，也就是说`Composite`中的每一个元素都要手动的给设置位置和大小，否则默认的位置和大小都为空，则显示不出来。
 
-* `FillLayout`: 所有的控件都会从水平或垂直方向挤占空间，并且平均分配大小。
-* `RowLayout`: 所有的控件自动排列到一行或一列。
-* `GridLayout`: 所有的控件一次放在格子里。
-* `FormLayout`: 所有的控件根据设置的相关性来排列，设置较为复杂。
-
+  * `FillLayout`: 所有的控件都会从水平或垂直方向挤占空间，并且平均分配大小。
+  * `RowLayout`: 所有的控件自动排列到一行或一列。
+  * `GridLayout`: 所有的控件一次放在格子里。
+  * `FormLayout`: 所有的控件根据设置的相关性来排列，设置较为复杂。
+更多内容请看[Layouts Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Layouts-Tutorial)
 
 ### 4. SWT示例和代码
 
