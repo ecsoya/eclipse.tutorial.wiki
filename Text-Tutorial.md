@@ -61,6 +61,55 @@ Text是一个允许用户输入文本的控件，org.eclipse.swt.widgets.Text提
 
 看一个具体的例子：
 
+		Display display = new Display();
+		Shell shell = new Shell(display);
+
+		shell.setText("Text Tutorial");
+		shell.setSize(300, 200);
+
+		shell.setLayout(new GridLayout());
+
+		final Label label = new Label(shell, SWT.NONE);
+		label.setLayoutData(new GridData(GridData.FILL_BOTH
+				| GridData.GRAB_HORIZONTAL | GridData.GRAB_VERTICAL));
+
+		final Text text1 = new Text(shell, SWT.BORDER);
+		text1.setLayoutData(new GridData(GridData.FILL_HORIZONTAL
+				| GridData.GRAB_HORIZONTAL));
+		text1.addSelectionListener(new SelectionListener() {
+
+			@Override
+			public void widgetSelected(SelectionEvent e) {
+				// Never called for text.
+			}
+
+			@Override
+			public void widgetDefaultSelected(SelectionEvent e) {
+				label.setText("Enter pressed: " + text1.getText());
+			}
+		});
+
+		final Text text2 = new Text(shell, SWT.SEARCH | SWT.ICON_SEARCH);
+		text2.setLayoutData(new GridData(GridData.FILL_HORIZONTAL
+				| GridData.GRAB_HORIZONTAL));
+		text2.setMessage("type message for search");
+		text2.addListener(SWT.DefaultSelection, new Listener() {
+
+			@Override
+			public void handleEvent(Event event) {
+				label.setText("Enter pressed to perform search : "
+						+ text2.getText());
+			}
+		});
+
+		shell.open();
+
+		while (!shell.isDisposed()) {
+			if (!display.readAndDispatch()) {
+				display.sleep();
+			}
+		}
+		display.dispose();
 
 如图：
 
