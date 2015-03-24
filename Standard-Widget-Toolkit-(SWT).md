@@ -80,8 +80,8 @@ So easy? 没错，赶紧试试上面的Hello World吧！
 
 参考资料：
 
-* [Snippets](http://www.eclipse.org/swt/snippets/)
-* [Examples](http://www.eclipse.org/swt/examples.php)
+* [SWT Snippets](http://www.eclipse.org/swt/snippets/)
+* [SWT Examples](http://www.eclipse.org/swt/examples.php)
 
 ***
 
