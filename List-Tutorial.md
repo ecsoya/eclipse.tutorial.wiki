@@ -45,11 +45,11 @@
 
 **1.** _**DefaultSelection**_：`通过addSelectionListener(SelectionListener)或addListener(SWT.DefaultSelection, Listener)来添加。`
 
-_触发条件_：当List中的某一项被双击时，立即触发。
+_触发条件_：`当List中的某一项被双击时，立即触发`。
 
 **2.** _**Selection**_：`通过addSelectionListener(SelectionListener)或addListener(SWT.Selection, Listener)来添加。`
 
-_触发条件_：当List中的选择项发生变化时，立即触发。
+_触发条件_：`当List中的选择项发生变化时，立即触发`。
 
 		Display display = new Display();
 		Shell shell = new Shell(display);
