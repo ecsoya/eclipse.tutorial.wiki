@@ -20,6 +20,7 @@
   * `setSize(width, height)：设置大小。`
   * `setBounds(x, y, widht, height)：设置位置和大小。`
   * `computeSize(width, height)：计算出当前控件的最好或首选的大小。里面的参数可以用（SWT.DEFAULT）来代替，也可以给定具体的数值。一般情况下，在使用Layout布局的时候，如果对控件的大小没有具体的说明，都会调用此方法计算控件的大小。`
+  * `setLayoutData(LayoutData)`：这个方法是和父容器的Layout配套使用的，里面可以配置一些控件的具体参数，详细内容请参考各个Layout的实现。
 
 ***
 `SWT`中提供了一些标准的`Layout`类，当然，你也可以自定义一些`Layout`，但所有的`Layout`都必须继承自`org.eclipse.swt.widgets.Layout`类。
