@@ -56,8 +56,8 @@ Text是一个允许用户输入文本的控件，org.eclipse.swt.widgets.Text提
 ### 事件监听：
 
 **1.** _**DefaultSelection**_：`通过addSelectionListener(SelectionListener)或addListener(SWT.DefaultSelection, Linstener)添加。`
-  
-  触发条件：
+
+_触发条件_：
   * `单行（SWT.SINGLE）文本框，当键盘的回车键（Enter）按下时触发。`
   * `搜索框（SWT.SEARCH），当键盘的回车键（Enter）按下时触发。当搜索框显示取消图标（SWT.ICON_CANCEL）时，点击取消图标清空文本也会触发，不过在Event的detail信息中会包含SWT.ICON_CANCEL值；同理，如果搜索框中显示搜索图标（SWT.ICON_SEARCH）时，点击搜索图标也会触发，且在Event的detail信息中会包含SWT.ICON_SEARCH值。`
 
@@ -119,7 +119,7 @@ Text是一个允许用户输入文本的控件，org.eclipse.swt.widgets.Text提
 
 **2.** _**Modify**_：`通过addModifyListener(ModifyListener)或addListener(SWT.Modify, Listener)添加。`
 
-触发条件：当文本框中的内容发生变化时立即触发。
+_触发条件_：当文本框中的内容发生变化时立即触发。
 
 		final Text text = new Text(shell, SWT.BORDER);
 		text.addModifyListener(new ModifyListener() {
@@ -133,7 +133,7 @@ Text是一个允许用户输入文本的控件，org.eclipse.swt.widgets.Text提
 
 **3.** _**Verify**_：`通过addVerifyListener(VerifyListener)或addListener(SWT.Verify, Listener)添加。`
 
-触发条件：当文本框的内容发生变化时立即触发，跟Modify类似，但是它的优先级比Modify高，也就是说如果Verify没有通过，文本框的内容就不会更改，Modify事件也就不会被触发了。这个监听一般用在我们需要输入一些特殊的字符（比如全是数字或全是字母等等）的情况下。
+_触发条件_：当文本框的内容发生变化时立即触发，跟Modify类似，但是它的优先级比Modify高，也就是说如果Verify没有通过，文本框的内容就不会更改，Modify事件也就不会被触发了。这个监听一般用在我们需要输入一些特殊的字符（比如全是数字或全是字母等等）的情况下。
 
 对于VerifyEvent，我们需要知道一下几点信心：
     
