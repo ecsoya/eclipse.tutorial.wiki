@@ -115,6 +115,20 @@ Text是一个允许用户输入文本的控件，org.eclipse.swt.widgets.Text提
 
 **[[images/image_swt_text3.png]]**
 
-2. Modify：
+2. Modify：通过addModifyListener(ModifyListener)或addListener(SWT.Modify, Listener)添加。
+
+触发条件，当文本框中的内容发生变化时立即触发。
+
+		final Text text = new Text(shell, SWT.BORDER);
+		text.addModifyListener(new ModifyListener() {
+
+			@Override
+			public void modifyText(ModifyEvent e) {
+				String newTextValue = text.getText();
+				// Put your code here
+			}
+		});
+
 3. Verify：
+
 4. OrientationChange：
