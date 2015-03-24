@@ -38,6 +38,11 @@
 ***
 ### 需要注意的问题
 
+ * `只读（SWT.READ_ONLY）属性只对下拉式（SWT.DROP_DOWN）Combo有用，而列表式（SWT.SIMPLE）Combo不能设置为只读。`
+ * `若非只读，Combo的可编辑的Text会支持Text控件的所有的属性，包括事件监听和处理。`
+ * `Combo的选项只支持非空的字符串，操作方法有：add(String), remove(index), remove(start, end)，getItems()，getItem(index)等。`
+ * `Combo的选择项的设置和读取都是通过选项的索引值（index）来完成的，比如：select(index)和getSelectionIndex()。`
+
 ***
 ### 事件监听
 
