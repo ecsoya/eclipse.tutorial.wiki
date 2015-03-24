@@ -30,7 +30,11 @@
   * [RowLayout](https://github.com/ecsoya/eclipse.tutorial/wiki/RowLayout-Tutorial)
   * [GridLayout](https://github.com/ecsoya/eclipse.tutorial/wiki/GridLayout-Tutorial)
   * [FormLayout](https://github.com/ecsoya/eclipse.tutorial/wiki/FormLayout-Tutorial)
- 
+
+在SWT的custom包中也有一个Layout，`org.eclipse.swt.custom.StackLayout`
+
+  * [StackLayout](https://github.com/ecsoya/eclipse.tutorial/wiki/StakLayout-Tutorial)
+
 ***
 参考资料：
 
