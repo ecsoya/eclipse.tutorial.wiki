@@ -46,5 +46,35 @@
 ***
 ### 事件监听
 
+**1.** _**DefaultSelection**_：`请看`[Text 事件监听](https://github.com/ecsoya/eclipse.tutorial/wiki/Text-Tutorial)
+
+**2.** _**Modify**_：`请看`[Text 事件监听](https://github.com/ecsoya/eclipse.tutorial/wiki/Text-Tutorial)
+
+**3.** _**Verify**_：`请看`[Text 事件监听](https://github.com/ecsoya/eclipse.tutorial/wiki/Text-Tutorial)
+
+**4.** _**Selection**_：`通过addSelectionListener(SelectionListener)或addListener(SWT.Selection, Listener)添加。`
+
+_触发条件:_
+
+  * 当Combo中的选择项更改时立即触发。
+
+    	Combo dropDown = new Combo(shell, SWT.DROP_DOWN);
+		dropDown.addSelectionListener(new SelectionAdapter() {
+			@Override
+			public void widgetSelected(SelectionEvent e) {
+				//Put your code here
+			}
+		});
+
+***
+参考资料：
+  * [Combo snippets](http://www.eclipse.org/swt/snippets/#combo)
+  * 如果想了解更多的关于设置颜色，字体等其它属性的相关内容，请移步至[控件的通用设置](https://github.com/ecsoya/eclipse.tutorial/wiki/Common-Properties-Tutorial)。
+  * 如果想了解更多的关于`Layout`和`LayoutData`的相关内容，请移步至[布局管理器](https://github.com/ecsoya/eclipse.tutorial/wiki/Layouts-Tutorial)。
+  * [SWT Example: ControlExample](http://www.eclipse.org/swt/examples.php)
+  * [Sample code and further information](http://www.eclipse.org/swt/)
+
 ***
 
+上一篇：[Text Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Text-Tutorial)
+下一篇：[List Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/List-Tutorial)
