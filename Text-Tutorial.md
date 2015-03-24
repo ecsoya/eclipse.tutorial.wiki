@@ -40,7 +40,7 @@ Text是一个允许用户输入文本的控件，org.eclipse.swt.widgets.Text提
 
 **[[images/image_swt_text1.png]]**
 
-需要注意的问题：
+### 需要注意的问题：
 
 1. `单行（SWT.SINGLE）和多行（SWT.MULTI）只能设置一个。`
 2. `自动换行（SWT.WRAP）只能应用在多行（SWT.MULTI）的Text中，如果不设置SWT.WRAP，多行的Text只有在文本中遇到换行符（\n）的情况下才换行。`
@@ -51,13 +51,13 @@ Text是一个允许用户输入文本的控件，org.eclipse.swt.widgets.Text提
 7. `只读的Text，不允许被修改内容，且背景色为灰色。`
 8. `默认情况下，Text是没有边界的，要用SWT.BORDER来显示边界。` 
 
-事件监听：
+### 事件监听：
 
-1. DefaultSelection：通过addSelectionListener(SelectionListener)或addListener(SWT.DefaultSelection, Linstener)添加。
+1. `DefaultSelection：通过addSelectionListener(SelectionListener)或addListener(SWT.DefaultSelection, Linstener)添加。`
   
   触发条件：
-  * 单行（SWT.SINGLE）文本框，当键盘的回车键（Enter）按下时触发。
-  * 搜索框（SWT.SEARCH），当键盘的回车键（Enter）按下时触发。当搜索框显示取消图标（SWT.ICON_CANCEL）时，点击取消图标清空文本也会触发，不过在Event的detail信息中会包含SWT.ICON_CANCEL值；同理，如果搜索框中显示搜索图标（SWT.ICON_SEARCH）时，点击搜索图标也会触发，且在Event的detail信息中会包含SWT.ICON_SEARCH值。
+  * `单行（SWT.SINGLE）文本框，当键盘的回车键（Enter）按下时触发。`
+  * `搜索框（SWT.SEARCH），当键盘的回车键（Enter）按下时触发。当搜索框显示取消图标（SWT.ICON_CANCEL）时，点击取消图标清空文本也会触发，不过在Event的detail信息中会包含SWT.ICON_CANCEL值；同理，如果搜索框中显示搜索图标（SWT.ICON_SEARCH）时，点击搜索图标也会触发，且在Event的detail信息中会包含SWT.ICON_SEARCH值。`
 
 看一个具体的例子：
 
