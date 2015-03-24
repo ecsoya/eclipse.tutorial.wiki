@@ -36,10 +36,14 @@
 
 **[[images/image_swt_list1.png]]**
 
+***
+
 ### 需要注意的地方
 
  * `默认情况下，List不显示边框，需要用SWT.BORDER来设置。`
  * `默认情况下，List不显示滚动条，需要用SWT.V_SCROLL和SWT.H_SCROLL来设置。`
+
+***
 
 ### 事件监听
 
