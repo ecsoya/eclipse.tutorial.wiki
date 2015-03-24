@@ -123,11 +123,12 @@ Label提供了三种对齐的方式：左对齐（`SWT.LEFT`）,居中对齐（`
 
 一目了然吧？
 
-Label的基本内容就这些。
-
+参考资料：
+  * [Label snippets](http://www.eclipse.org/swt/snippets/#label)
   * 如果想了解更多的关于设置颜色，字体等其它属性的相关内容，请移步至[控件的通用设置](https://github.com/ecsoya/eclipse.tutorial/wiki/Common-Properties-Tutorial)。
-
   * 如果想了解更多的关于`Layout`和`LayoutData`的相关内容，请移步至[布局管理器](https://github.com/ecsoya/eclipse.tutorial/wiki/Layouts-Tutorial)。
+  * [SWT Example: ControlExample](http://www.eclipse.org/swt/examples.php)
+  * [Sample code and further information](http://www.eclipse.org/swt/)
 
 ***
 
