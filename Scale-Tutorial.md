@@ -41,7 +41,7 @@
 
 **1.** _**Selection**_：`通过addSelectionListener(SelectionListener)或addListener(SWT.Selection, Listener)添加。`
 
-    		Display display = new Display();
+    	Display display = new Display();
 		Shell shell = new Shell(display);
 
 		shell.setText("Scale Tutorial");
