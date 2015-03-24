@@ -137,10 +137,10 @@ Text是一个允许用户输入文本的控件，org.eclipse.swt.widgets.Text提
 
 对于VerifyEvent，我们需要知道一下几点信心：
     
-    * `VerifyEvent.start：文本改变的起始位置。`
-    * `VerifyEvent.end：文本改变的结束位置。`
-    * `VerifyEvent.text：输入的新的文本。`
-    * `VerifyEvent.doit：设置为false，则表明Verify没有通过。`
+   * `VerifyEvent.start：文本改变的起始位置。`
+   * `VerifyEvent.end：文本改变的结束位置。`
+   * `VerifyEvent.text：输入的新的文本。`
+   * `VerifyEvent.doit：设置为false，则表明Verify没有通过。`
 
 通过一段示例来加深印象：
 
