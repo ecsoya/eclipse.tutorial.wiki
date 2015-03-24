@@ -32,3 +32,16 @@
 
 **[[images/image_swt_slider.png]]**
 
+***
+参考资料：
+  * [Slider snippets](http://www.eclipse.org/swt/snippets/#slider)
+  * 如果想了解更多的关于设置颜色，字体等其它属性的相关内容，请移步至[控件的通用设置](https://github.com/ecsoya/eclipse.tutorial/wiki/Common-Properties-Tutorial)。
+  * 如果想了解更多的关于`Layout`和`LayoutData`的相关内容，请移步至[布局管理器](https://github.com/ecsoya/eclipse.tutorial/wiki/Layouts-Tutorial)。
+  * [SWT Example: ControlExample](http://www.eclipse.org/swt/examples.php)
+  * [Sample code and further information](http://www.eclipse.org/swt/)
+
+***
+
+上一篇：[Scale Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Scale-Tutorial)
+下一篇：[Spinner Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Spinner-Tutorial)
+
