@@ -53,7 +53,7 @@ Text是一个允许用户输入文本的控件，org.eclipse.swt.widgets.Text提
 
 ### 事件监听：
 
-1. `DefaultSelection：通过addSelectionListener(SelectionListener)或addListener(SWT.DefaultSelection, Linstener)添加。`
+_**DefaultSelection**_：`通过addSelectionListener(SelectionListener)或addListener(SWT.DefaultSelection, Linstener)添加。`
   
   触发条件：
   * `单行（SWT.SINGLE）文本框，当键盘的回车键（Enter）按下时触发。`
@@ -115,7 +115,7 @@ Text是一个允许用户输入文本的控件，org.eclipse.swt.widgets.Text提
 
 **[[images/image_swt_text3.png]]**
 
-2. Modify：通过addModifyListener(ModifyListener)或addListener(SWT.Modify, Listener)添加。
+_**Modify**_：`通过addModifyListener(ModifyListener)或addListener(SWT.Modify, Listener)添加。`
 
 触发条件，当文本框中的内容发生变化时立即触发。
 
