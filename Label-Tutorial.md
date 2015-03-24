@@ -131,4 +131,5 @@ Label的基本内容就这些。
 
 ***
 
+上一篇：[Widgets Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/SWT-Widgets)
 下一篇：[Button Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Button-Tutorial)
