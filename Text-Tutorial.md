@@ -176,6 +176,7 @@ Text是一个允许用户输入文本的控件，org.eclipse.swt.widgets.Text提
 				int end = e.end;
 				String newValue = e.text;
 				result.setText("Replace [" + start +"-" + end + "] to '" + newValue + "'");
+                 // Character 'd' is not allowed.
 				if ("d".endsWith(newValue)){
 					e.doit = false;
 				}
@@ -191,4 +192,4 @@ Text是一个允许用户输入文本的控件，org.eclipse.swt.widgets.Text提
 		}
 		display.dispose();
 
-4. OrientationChange：
+**4.** _**OrientationChange**_：
