@@ -43,6 +43,7 @@
         * [RowLayout Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/RowLayout-Tutorial)
         * [GridLayout Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/GridLayout-Tutorial)
         * [FormLayout Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/FormLayout-Tutorial)
+        * [StackLayout](https://github.com/ecsoya/eclipse.tutorial/wiki/StakLayout-Tutorial)
     * [Resource Management Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Resource-Management-Tutorial)
         * [Color Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Color-Tutorial)
         * [Font Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Font-Tutorial)
