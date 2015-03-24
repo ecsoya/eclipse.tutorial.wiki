@@ -39,5 +39,5 @@
 
 效果如图：
 
-**[[images/image_swt_datatime.png]]**
+**[[images/image_swt_datetime.png]]**
 
