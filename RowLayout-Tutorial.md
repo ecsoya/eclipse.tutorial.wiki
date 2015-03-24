@@ -20,4 +20,7 @@
 **[[images/image_swt_rowlayout.gif]]**
 
 ***
-在前面的章节有提到，
+在前面的章节有提到，子控件可以设置LayoutData来自定义一些属性，现在我们就来看看和RowLayout配套使用的org.eclipse.swt.layout.RowData吧。
+  * _**height**_：`指定控件的高度值，在Layout的时候会根据它来计算控件的大小（即调用computeSize(width, height)），默认为SWT.DEFAULT。`
+  * _**width**_：`指定控件的宽度值，在Layout的时候会根据它来计算控件的大小（即调用computeSize(width, height)），默认为SWT.DEFAULT。`
+  * _**exclude**_：`当设置为true的时候，Layout会忽略它的存在，不给它分配空间。默认为false。`
