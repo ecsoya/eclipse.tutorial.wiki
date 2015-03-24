@@ -45,9 +45,9 @@
 
 ### 事件监听
 
-**1.** _**DefaultSelection**_：按下回车键（Enter）时触发。
+**1.** _**DefaultSelection**_：`按下回车键（Enter）时触发。`
 
-**2.** _**Selection**_：Date或Time发生改变时触发。
+**2.** _**Selection**_：`Date或Time发生改变时触发。`
 
 ***
 参考资料：
