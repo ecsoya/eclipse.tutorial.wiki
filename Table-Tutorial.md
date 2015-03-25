@@ -77,7 +77,55 @@ _**第二步. 添加Table里面的内容（TableItem）**_：
 
 _**第三步.设置表头（TableColumn）**_
 
+给table1添加一列：
 
+		// Add table column
+		TableColumn nameColumn = new TableColumn(table1, SWT.CENTER);
+		nameColumn.setText("Name");
+
+给table2也添加一列：
+
+		// Add table column
+		TableColumn optionColumn = new TableColumn(table2, SWT.CENTER);
+		optionColumn.setText("Option");
+
+看看效果如何？
+
+**[[images/image_swt_table4.png]]**
+
+噢噢，怎么回事？怎么又成小白了？
+
+哈哈，别着急，我来告诉你为什么！
+
+TableColumn在初始化的时候，将自己的宽度设为0了，其实，现在Table里面不是没有东西，而是被隐藏了。我们需要给TableColumn设置一个足够大的宽度就可以了。
+
+试试把下面2句加进去吧：
+
+		nameColumn.setWidth(50);
+
+		optionColumn.setWidth(50);
+
+这下怎么样？
+
+**[[images/image_swt_table5.png]]**
+
+出来了吧？
+
+内容是出来了，可是我们添加的表头呢？还是没有显示啊？
+
+哦，忘了告诉你了，Table在默认情况下是不显示表头的，我们还需要加一行代码：
+
+		// Make herder visible
+		table1.setHeaderVisible(true);
+
+		// Make herder visible
+		table2.setHeaderVisible(true);
+
+图呢？
+
+**[[images/image_swt_table6.png]]**
+
+终于搞定了！
 
 ***
 参考资料：
