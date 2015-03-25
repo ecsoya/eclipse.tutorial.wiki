@@ -129,6 +129,15 @@ TableColumn在初始化的时候，将自己的宽度设为0了，其实，现�
 
 终于搞定了！
 
+不过好单调啊，能不能加点图片什么的装饰一下？
+
+当然可以了！
+
+_**第四步.设置图片**_
+
+    TableItem.setImage(image);
+    TableColumn.setImage(image);
+
 ***
 参考资料：
   * [Table, TableItem, TableColumn snippets](http://www.eclipse.org/swt/snippets/#table)
