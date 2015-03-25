@@ -154,6 +154,14 @@ _**第四步.设置图片**_
 4. `TableColumn能不能缩放？改变宽度？`
 5. `能不能点击TableColumn实现排序？` 
 
+这些问题其实都很简单，多看看Javadoc或是参考资料中的示例就能找到答案。
+***
+### 一个关于SWT.VIRTUAL的示例
+
+***
+### 事件监听
+
+
 ***
 参考资料：
   * [Table, TableItem, TableColumn snippets](http://www.eclipse.org/swt/snippets/#table)
