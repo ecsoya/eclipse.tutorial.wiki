@@ -4,6 +4,50 @@
 
 **[[images/image_swt_table.png]]**
 
+### 怎么创建Table？接下来我们就一步一步去创建一个Table出来。
+
+_**第一步. 初始化**_：
+
+        Display display = new Display();
+		Shell shell = new Shell(display);
+
+		shell.setText("Table Tutorial");
+		shell.setSize(400, 200);
+
+		GridLayout layout = new GridLayout(2, true);
+		layout.marginWidth = 10;
+		layout.marginHeight = 10;
+		layout.horizontalSpacing = 10;
+		layout.verticalSpacing = 0;
+		shell.setLayout(layout);
+
+		new Label(shell, SWT.NONE).setText("Table with default style");
+		new Label(shell, SWT.NONE).setText("Table with SWT.CHECK style");
+
+		// Table with default style
+		Table table1 = new Table(shell, SWT.BORDER);
+		table1.setLayoutData(new GridData(SWT.FILL, SWT.FILL, true, true));
+
+		// Table with SWT.CHECK style
+		Table table2 = new Table(shell, SWT.CHECK | SWT.BORDER);
+		table2.setLayoutData(new GridData(SWT.FILL, SWT.FILL, true, true));
+
+		shell.open();
+
+		while (!shell.isDisposed()) {
+			if (!display.readAndDispatch()) {
+				display.sleep();
+			}
+		}
+		display.dispose();
+
+如上代码，我们创建了两个Table，一个是默认的，一个是实现了SWT.CHECK的，看图：
+
+**[[images/image_swt_table2.png]]**
+
+咦？怎么什么都没有，空白的！是的，我们还没有给他们添加东西呢。
+
+_**第二步. 添加Table里面的内容**_：
 
 ***
 参考资料：
