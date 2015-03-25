@@ -135,8 +135,24 @@ TableColumn在初始化的时候，将自己的宽度设为0了，其实，现�
 
 _**第四步.设置图片**_
 
-    TableItem.setImage(image);
-    TableColumn.setImage(image);
+    tableItem.setImage(image);
+    tableColumn.setImage(image);
+
+此处只是写出了方法，并没有具体的代码示例，效果可以如下图：
+
+**[[images/image_swt_table7.png]]**
+
+至此，两个简单的Table就算完成了。有没有问题？
+
+没有？
+
+那么好，我有几个问题：
+
+1. 如何让Table显示成单元格？
+2. TableColumn能不能移动？改变位置？
+3. TableColumn能不能缩放？改变宽度？
+4. 能不能点击TableColumn实现排序？
+5. 能不能添加多个TableColumn？如果能，TableItem又怎么设置？
 
 ***
 参考资料：
