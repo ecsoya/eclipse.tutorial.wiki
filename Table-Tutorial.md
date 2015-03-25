@@ -283,6 +283,7 @@ _触发条件_: 当某一行被双击选择时触发。
 
 _触发条件_: 由于上面三个事件都是在TableItem的状态发生改变时触发的，比如鼠标移动，Item选择，Table移动等等。并且这三个事件都会反复的调用，所以用的时候要比较小心。我们一般情况下用它们来实现一些特殊功能，或者自己画一些TableItem。
 
+想了解更多的关于自定义Table的相关内容请看[Custom Drawing Table and Tree Items](http://www.eclipse.org/articles/article.php?file=Article-CustomDrawingTableAndTreeItems/index.html)
 
 ***
 参考资料：
