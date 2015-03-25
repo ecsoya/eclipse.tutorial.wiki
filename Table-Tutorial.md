@@ -148,11 +148,11 @@ _**第四步.设置图片**_
 
 那么好，我有几个问题：
 
-1. 如何让Table显示成单元格？
-2. TableColumn能不能移动？改变位置？
-3. TableColumn能不能缩放？改变宽度？
-4. 能不能点击TableColumn实现排序？
-5. 能不能添加多个TableColumn？如果能，TableItem又怎么设置？
+1. `如何让Table显示成单元格？`
+2. `能不能添加多个TableColumn？如果能，TableItem又怎么设置？`
+3. `TableColumn能不能移动？改变位置？`
+4. `TableColumn能不能缩放？改变宽度？`
+5. `能不能点击TableColumn实现排序？` 
 
 ***
 参考资料：
