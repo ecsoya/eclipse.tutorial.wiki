@@ -155,6 +155,7 @@ _**第四步.设置图片**_
 5. `能不能点击TableColumn实现排序？` 
 
 这些问题其实都很简单，多看看Javadoc或是参考资料中的示例就能找到答案。
+
 ***
 ### 一个关于SWT.VIRTUAL的示例
 
@@ -182,10 +183,29 @@ SWT引入了一个参数SWT.VIRTUAL，它是在初始化Table的时候应用的�
             }
         }); 
 
+***
+### 其它参数介绍
+
+1. SWT.SINGLE和SWT.MULTI
+
+2. SWT.FULL_SELECTION
+
+3. SWT.HIDE_SELECTION
+
+4. SWT.NO_SCROLL
 
 ***
 ### 事件监听
 
+1. Selection
+
+2. DefaultSelection
+
+3. MeasureItem
+
+4. EraseItem
+
+5. PaintItem
 
 ***
 参考资料：
