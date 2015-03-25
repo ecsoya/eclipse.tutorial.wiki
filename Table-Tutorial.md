@@ -158,6 +158,31 @@ _**第四步.设置图片**_
 ***
 ### 一个关于SWT.VIRTUAL的示例
 
+可能有人会想到，如果要往Table里面添加比较大的数据量时该怎么办？一项一项添加，会不会影响Table的性能？当添加数以万计的数据的时候，table需要多久才能响应到界面上？虽然现在机器的性能都比较强悍，但是在这个数据量爆棚，处处弥漫着大数据的时代，一切皆有可能。
+SWT引入了一个参数SWT.VIRTUAL，它是在初始化Table的时候应用的，它能很好的解决大数据的问题，它的核心理念是，每一次Table只加载界面上可能显示的条目，固然你的数据量很大，但你的显示屏总是有限的吧，但你拉动滚动条进行刷新的时候，根据需要再去动态的显示余下的部分。
+
+好了，把大象装冰箱，总共分三步：
+
+1. 初始化Table。
+
+        Table table = new Table(parent, SWT.VIRTUAL);
+
+2. 设置数据总数。
+ 
+        table.setItemCount(1000000000);
+
+3. 动态加载
+    
+        table.addListener (SWT.SetData, new Listener () {
+            public void handleEvent (Event event) {
+                TableItem item = (TableItem) event.item;
+                int index = table.indexOf (item);
+                item.setText ("Item " + index);
+                System.out.println (item.getText ());
+            }
+        }); 
+
+
 ***
 ### 事件监听
 
