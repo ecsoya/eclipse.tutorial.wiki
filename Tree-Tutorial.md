@@ -1,1 +1,1 @@
-## SWT Tree and TreeItem
+`Tree`和上一篇讲过的[Table](https://github.com/ecsoya/eclipse.tutorial/wiki/Table-Tutorial)非常类似。是由`org.eclipse.swt.widgets.Tree`，`org.eclipse.swt.widgets.TreeItem`和`org.eclipse.swt.widgets.TreeColumn`实现的，只不过TreeItem还可以添加子节点罢了。
