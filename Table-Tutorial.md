@@ -186,26 +186,103 @@ SWT引入了一个参数SWT.VIRTUAL，它是在初始化Table的时候应用的�
 ***
 ### 其它参数介绍
 
-1. SWT.SINGLE和SWT.MULTI
+1. `SWT.SINGLE和SWT.MULTI：Table是支持单选还是支持多选。`
 
-2. SWT.FULL_SELECTION
+2. `SWT.FULL_SELECTION：当设置了这个style之后，选择Table的一行时，会选择这个行的所有列，默认情况下会只选择第一个单元格，即第一列。`
 
-3. SWT.HIDE_SELECTION
+3. `SWT.HIDE_SELECTION：当设置了这个style之后，如果Table失去焦点（focusLost）之后，当前选择的行将不再高亮显示，直到Table再次得到焦点（focusGained）。默认情况是无论Table是否失去焦点，当前选择的行都会高亮显示。`
 
-4. SWT.NO_SCROLL
+4. `SWT.NO_SCROLL：很简单，不要滚动条。默认情况下，Table的水平和垂直的滚动条都会显示。`
 
 ***
 ### 事件监听
 
-1. Selection
+**1.** _**Selection**_：`通过addSelectionListener(SelectionListener)或addListener(SWT.Selection, Listener)来添加。`
 
-2. DefaultSelection
+_触发条件_:
+  
+  * `当table的某一行被选中时，立即触发。`
+  * `当checkbox被选中时触发，为了与普通的选择区分，event.detail的值等于SWT.CHECK。`
 
-3. MeasureItem
 
-4. EraseItem
+**2.** _**DefaultSelection**_：`通过addSelectionListener(SelectionListener)或addListener(SWT.DefaultSelection, Listener)来添加。`
 
-5. PaintItem
+_触发条件_: 当某一行被双击选择时触发。
+
+		Display display = new Display();
+		Shell shell = new Shell(display);
+
+		shell.setText("Table Events Tutorial");
+		shell.setSize(400, 400);
+
+		shell.setLayout(new FillLayout(SWT.VERTICAL));
+
+		final Text label = new Text(shell, SWT.V_SCROLL | SWT.WRAP);
+
+		final Table table = new Table(shell, SWT.BORDER | SWT.CHECK
+				| SWT.FULL_SELECTION);
+
+		Image taskImage = new Image(display,
+				TableEventsTutorial.class.getResourceAsStream("task.gif"));
+
+		TableColumn nameColumn = new TableColumn(table, SWT.CENTER);
+		nameColumn.setText("Name");
+		nameColumn.setWidth(180);
+		nameColumn.setImage(taskImage);
+
+		table.setHeaderVisible(true);
+		table.setLinesVisible(true);
+
+		Image helpImage = new Image(display,
+				TableEventsTutorial.class.getResourceAsStream("help.gif"));
+
+		TableColumn optionColumn = new TableColumn(table, SWT.CENTER);
+		optionColumn.setText("Option");
+		optionColumn.setWidth(180);
+		optionColumn.setImage(helpImage);
+
+		for (int i = 0; i < 5; i++) {
+			TableItem item = new TableItem(table, SWT.CENTER);
+			item.setText(0, "item-name- " + i);
+			item.setText(1, "item-option- " + i);
+			item.setImage(0, taskImage);
+			item.setImage(1, helpImage);
+		}
+
+		table.addSelectionListener(new SelectionListener() {
+
+			@Override
+			public void widgetSelected(SelectionEvent e) {
+				String string = e.detail == SWT.CHECK ? " Checked"
+						: " Selected";
+				label.append("\n" + e.item + string);
+			}
+
+			@Override
+			public void widgetDefaultSelected(SelectionEvent e) {
+				label.append("\nDouble clicked on " + e.item);
+			}
+		});
+
+		shell.open();
+
+		while (!shell.isDisposed()) {
+			if (!display.readAndDispatch()) {
+				display.sleep();
+			}
+		}
+		taskImage.dispose();
+		helpImage.dispose();
+		display.dispose();
+
+**3.** _**MeasureItem**_：`通过addListener(SWT.MeasureItem, Listener)来添加。`
+
+**4.** _**EraseItem**_：`通过addListener(SWT.EraseItem, Listener)来添加。`
+
+**5.** _**PaintItem**_：`通过addListener(SWT.PaintItem, Listener)来添加。`
+
+_触发条件_: 由于上面三个事件都是在TableItem的状态发生改变时触发的，比如鼠标移动，Item选择，Table移动等等。并且这三个事件都会反复的调用，所以用的时候要比较小心。我们一般情况下用它们来实现一些特殊功能，或者自己画一些TableItem。
+
 
 ***
 参考资料：
