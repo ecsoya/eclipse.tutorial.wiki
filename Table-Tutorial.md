@@ -49,6 +49,23 @@ _**第一步. 初始化**_：
 
 _**第二步. 添加Table里面的内容**_：
 
+给table1添加5行：
+    
+    // Add 5 table items.
+		for (int i = 0; i < 5; i++) {
+			TableItem item = new TableItem(table1, SWT.CENTER);
+			item.setText("default-item " + i);
+		}
+
+给table2添加5行
+
+    // Add 5 table items.
+		for (int i = 0; i < 5; i++) {
+			TableItem item = new TableItem(table2, SWT.CENTER);
+			item.setText("check-item " + i);
+		}
+
+
 ***
 参考资料：
   * [Table, TableItem, TableColumn snippets](http://www.eclipse.org/swt/snippets/#table)
