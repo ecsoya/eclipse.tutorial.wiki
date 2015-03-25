@@ -96,7 +96,33 @@
 
 **[[images/image_swt_tree.png]]**
 
+***
+### Expand 和 Collapse
+当然了，`Tree`和`Table`的最大的不同就是`TreeItem`可以有子节点，有了子节点就会涉及到`Expand`和`Collapse`。
+上面的例子中你应该已经看见了，有些节点是展开的。方法其实很简单，就一句：
 
+    item.setExpanded(true);
+
+但是，有个前提，必须是当前的`TreeItem`有子节点的情况下设置才会有效。换言之，就是这个方法的调用，必须放在创建子节点之后，切记。
+
+关于`Expand`和`Collapse`不得不说说`TreeListener`。
+
+		tree.addTreeListener(new TreeListener() {
+			
+			@Override
+			public void treeExpanded(TreeEvent e) {
+				//Put your code here.
+			}
+			
+			@Override
+			public void treeCollapsed(TreeEvent e) {
+				//Put your code here.				
+			}
+		});
+
+没错，就是展开节点和合上节点之后会触发的事件。
+
+***
 想了解更多的关于自定义Tree的相关内容请看[Custom Drawing Table and Tree Items](http://www.eclipse.org/articles/article.php?file=Article-CustomDrawingTableAndTreeItems/index.html)
 
 ***
