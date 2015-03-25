@@ -98,8 +98,8 @@
 
 ***
 ### Expand 和 Collapse
-当然了，`Tree`和`Table`的最大的不同就是`TreeItem`可以有子节点，有了子节点就会涉及到`Expand`和`Collapse`。
-上面的例子中你应该已经看见了，有些节点是展开的。方法其实很简单，就一句：
+我们已经提过而且看到`Tree`和`Table`的最大的不同就是`TreeItem`可以有子节点，那么，有了子节点就会涉及到`Expand`和`Collapse`。
+通过上面的示例你应该已经看见了，有些节点是展开的。方法其实很简单，就一句：
 
     item.setExpanded(true);
 
