@@ -51,7 +51,7 @@ _**第二步. 添加Table里面的内容**_：
 
 给table1添加5行：
     
-    // Add 5 table items.
+        // Add 5 table items.
 		for (int i = 0; i < 5; i++) {
 			TableItem item = new TableItem(table1, SWT.CENTER);
 			item.setText("default-item " + i);
@@ -59,11 +59,24 @@ _**第二步. 添加Table里面的内容**_：
 
 给table2添加5行
 
-    // Add 5 table items.
+        // Add 5 table items.
 		for (int i = 0; i < 5; i++) {
 			TableItem item = new TableItem(table2, SWT.CENTER);
 			item.setText("check-item " + i);
 		}
+
+再来看一看：
+
+**[[images/image_swt_table3.png]]**
+
+怎么样？有东西了吧？
+
+嗯，有是有了，好像还缺点啥啊！Table是不是应该加个表头什么的啊？
+
+嘿嘿，行，就给他设置个表头吧。
+
+_**第三步.设置表头（TableColumn）**_
+
 
 
 ***
