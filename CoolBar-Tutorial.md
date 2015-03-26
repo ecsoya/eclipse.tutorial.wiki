@@ -5,7 +5,7 @@
 		Display display = new Display();
 		final Shell shell = new Shell(display);
 
-		shell.setText("ToolBar Tutorial");
+		shell.setText("CoolBar Tutorial");
 		shell.setSize(300, 200);
 
 		shell.setLayout(new RowLayout());
@@ -15,14 +15,16 @@
 
 		final CoolBar coolBar = new CoolBar(shell, SWT.HORIZONTAL | SWT.FLAT);
 
-		for (int i = 0; i < 3; i++) {
+		for (int i = 0; i < 5; i++) {
 			CoolItem item = new CoolItem(coolBar, SWT.NONE);
 			Button control = new Button(coolBar, SWT.NONE);
 			control.setImage(taskImage);
+			control.setText("Button - " + i);
 			item.setControl(control);
 			Point size = control.computeSize(SWT.DEFAULT, SWT.DEFAULT);
 			item.setPreferredSize(item.computeSize(size.x, size.y));
 		}
+		coolBar.setWrapIndices(new int[] { 1, 3 });
 		coolBar.pack();
 		shell.open();
 
@@ -38,3 +40,7 @@
 
 **[[images/image_swt_coolbar.png]]**
 
+### 要点
+
+1. CoolBar也分为水平的（SWT.HORIZONTAL）和垂直（SWT.VERTICAL）的两种。
+2. 
