@@ -51,7 +51,7 @@ _**CoolBar**_
 
 _**CoolItem**_
 
-1. **Size**：CoolItem的大小一定要自己设置，其中有三个概念，setMinimumSize(),setPreferredSize()和setSize()，并且这些值的默认都是0。最小值是在缩放CoolItem的时候会用到，size如果没有设置，就取PreferredSize，如果都没有设置，则CoolItem就不会显示。
+1. **Size**：`CoolItem的大小一定要自己设置，其中有三个概念，setMinimumSize(),setPreferredSize()和setSize()，并且这些值的默认都是0。最小值是在缩放CoolItem的时候会用到，size如果没有设置，就取PreferredSize，如果都没有设置，则CoolItem就不会显示。`
 2. **SWT.DROP_DOWN**：`下拉菜单。`
 3. **SelectionListener**：`选择下拉菜单按钮时触发。`
 
