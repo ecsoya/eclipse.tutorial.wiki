@@ -38,7 +38,7 @@
 
 如图：
 
-**[[images/image_swt_coolbar.png]]**
+**[[images/image_swt_coolbar1.png]]**
 
 ### 要点
 
