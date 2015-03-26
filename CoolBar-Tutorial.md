@@ -51,7 +51,21 @@ _**CoolBar**_
 
 _**CoolItem**_
 
-1. **SWT.DROP_DOWN**：下拉菜单。
-2. **SelectionListener**：选择下拉菜单按钮时触发。
+1. **Size**：CoolItem的大小一定要自己设置，其中有三个概念，setMinimumSize(),setPreferredSize()和setSize()，并且这些值的默认都是0。最小值是在缩放CoolItem的时候会用到，size如果没有设置，就取PreferredSize，如果都没有设置，则CoolItem就不会显示。
+2. **SWT.DROP_DOWN**：`下拉菜单。`
+3. **SelectionListener**：`选择下拉菜单按钮时触发。`
 
-请看示例：[drop-down a chevron menu containing hidden tool items](http://git.eclipse.org/c/platform/eclipse.platform.swt.git/tree/examples/org.eclipse.swt.snippets/src/org/eclipse/swt/snippets/Snippet140.java)
+关于2和3，请看示例：[drop-down a chevron menu containing hidden tool items](http://git.eclipse.org/c/platform/eclipse.platform.swt.git/tree/examples/org.eclipse.swt.snippets/src/org/eclipse/swt/snippets/Snippet140.java)
+
+***
+参考资料：
+  * [CoolBar snippets](http://www.eclipse.org/swt/snippets/#coolbar)
+  * 如果想了解更多的关于设置颜色，字体等其它属性的相关内容，请移步至[控件的通用设置](https://github.com/ecsoya/eclipse.tutorial/wiki/Common-Properties-Tutorial)。
+  * 如果想了解更多的关于`Layout`和`LayoutData`的相关内容，请移步至[布局管理器](https://github.com/ecsoya/eclipse.tutorial/wiki/Layouts-Tutorial)。
+  * [SWT Example: ControlExample](http://www.eclipse.org/swt/examples.php)
+  * [Sample code and further information](http://www.eclipse.org/swt/)
+
+***
+
+上一篇：[ToolBar Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/ToolBar-Tutorial)
+下一篇：[ProgressBar Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/ProgressBar-Tutorial)
