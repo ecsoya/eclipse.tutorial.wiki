@@ -1,4 +1,4 @@
-ToolBar（工具条）是一个非常常用的组件，它由org.eclipse.swt.widgets.ToolBar和org.eclipse.swt.widgets.ToolItem来实现。
+`ToolBar`（工具条）是一个非常常用的组件，它由`org.eclipse.swt.widgets.ToolBar`和`org.eclipse.swt.widgets.ToolItem`来实现。
 
 先看一段示例：
 
@@ -96,4 +96,28 @@ ToolBar（工具条）是一个非常常用的组件，它由org.eclipse.swt.wid
 如图：
 
 **[[images/image_swt_toolbar.png]]**
+
+### 解析
+
+_**关于ToolBar**_：
+
+1. `ToolBar是所有工具（ToolItem）的容器，可以是水平的（SWT.HORIZONTAL），也可以是垂直的(SWT.VERTICAL)。`
+2. `SWT.FLAT：用来设置要不要显示分割线（ToolItem（SWT.SEPARATOR））。`
+3. `SWT.WRAP：用来设置工具的自动换行。`
+4. `SWT.RIGHT：用来设置工具的文本（text）显示在图片（image）的右边。`
+
+_**关于ToolItem**_：
+
+1. `SWT.PUSH：普通的按钮。`
+2. `SWT.CHECK：多选按钮。`
+3. `SWT.RADIO：单选按钮。`
+4. `SWT.DROP_DOWN：下拉式按钮，点击箭头会显示下拉菜单。`
+5. `SWT.SEPARATOR：分割线，当且仅当ToolBar拥有SWT.FLAT风格时显示。`
+6. `setHotImage()：设置一个当鼠标移动到ToolItem上时显示的图片。`
+7. `setDisableImage()：设置一个当ToolItem不可用时的图片。`
+8. `getSelection()和setSelection()：boolean类型的变量，只有对SWT.CHECK和SWT.RADIO有效。`
+9. `Selection事件：每一个工具（ToolItem）想要做什么事，全靠添加Selection监听来实现。`
+  * `一般情况：鼠标点击工具时立即触发。`
+  * `SWT.DROP_DOWN：鼠标点击工具时立即触发，当鼠标点击下拉箭头时，event.detail==SWT.ARROW，上面的示例中有用到。`
+  * `SWT.RADIO：因为RADIO是单选项，当一个RADIO被选择时，以前被选中的RADIO都会被取消选择，因而也会被动的触发Selection事件。`
 
