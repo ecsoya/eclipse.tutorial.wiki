@@ -12,10 +12,10 @@ TaskBar是系统任务栏，一般情况下，程序运行起来之后，在系�
 		}
 第三步：如果TaskItem不是空的，就可以进行一下设置了：
 
-  * `item.setOverlayImage(display.getSystemImage(SWT.ICON_ERROR));` **[[images/image_swt_taslbar_overlayimage.png]]**
-  * `item.setOverlayText("OK");` **[[images/image_swt_taslbar_overlaytext.png]]**
+  * `item.setOverlayImage(display.getSystemImage(SWT.ICON_ERROR));` **[[images/image_swt_taskbar_overlayimage.png]]**
+  * `item.setOverlayText("OK");` **[[images/image_swt_taskbar_overlaytext.png]]**
   * `item.setProgress(50);`
-  * `item.setProgressState(SWT.NORMAL);` **[[images/image_swt_taslbar_normal.png]]** 
-  * `item.setProgressState(SWT.ERROR);` **[[images/image_swt_taslbar_error.png]]**
-  * `item.setProgressState(SWT.PAUSED);` **[[images/image_swt_taslbar_paused.png]]**
+  * `item.setProgressState(SWT.NORMAL);` **[[images/image_swt_taskbar_normal.png]]** 
+  * `item.setProgressState(SWT.ERROR);` **[[images/image_swt_taskbar_error.png]]**
+  * `item.setProgressState(SWT.PAUSED);` **[[images/image_swt_taskbar_paused.png]]**
 
