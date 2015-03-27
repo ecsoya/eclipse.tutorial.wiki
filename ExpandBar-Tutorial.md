@@ -54,6 +54,21 @@
 
 **[[images/image_swt_expandbar.png]]**
 
+### 要点
+
+_**ExpandItem**_
+
+1. `setText()：设置Item上面显示的文字。`
+2. `setImage()：设置Item上面显示的图片。`
+3. `setExpand()：设置Item的展开状态，默认为收起来的。`
+4. `setHeight()：设置Item的内容展开后的高度，默认为0，此项一定要设置，否则即便展开，也看不见里面的内容。`
+
+_**ExpandBar**_
+
+1. `SWT.V_SCROLL：允许加一个垂直的滚动条。`
+2. `setSpacing()：设置每一个Item之间的距离。`
+3. `ExpandListener：添加事件，当ExpandItem展开或是收起的时候触发。`
+
 ***
 参考资料：
   * [ExpandBar snippets](http://www.eclipse.org/swt/snippets/#expandbar)
