@@ -37,6 +37,10 @@
 
 **[[images/image_swt_progressbar.png]]**
 
+### State
+
+ProgressBar在有些系统中（如Windows 7）支持三种类型的状态：SWT.NORMAL，SWT.ERROR和SWT.PAUSED。一般情况下会在[TaskBar](https://github.com/ecsoya/eclipse.tutorial/wiki/TaskBar-Tutorial)上面以不同的颜色同步显示进度。
+
 ***
 参考资料：
   * [ProgressBar snippets](http://www.eclipse.org/swt/snippets/#progressbar)
