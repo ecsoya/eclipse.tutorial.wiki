@@ -48,4 +48,19 @@
 
 **[[images/image_swt_sash.png]]**
 
-图中所示的红色横条和灰色竖条就是Sash，他们是可以拖动的。
+图中所示的红色横条和灰色竖条就是`Sash`，他们是可以拖动的。
+
+### SWT.SMOOTH
+
+`Sash`被设置了`SWT.SMOOTH`属性之后，`Sash`的实际位置会随着`Sash`的拖动而自动更新。反之，`Sash`不会被真正的拖动，只会出现一个预览，`Sash`的位置需要自行去修改，请看上面示例中的垂直的`Sash`。
+
+***
+参考资料：
+  * [Sash snippets](http://www.eclipse.org/swt/snippets/#sash)
+  * [SWT Example: ControlExample](http://www.eclipse.org/swt/examples.php)
+  * [Sample code and further information](http://www.eclipse.org/swt/)
+
+***
+
+上一篇：[Menu Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Menu-Tutorial)
+下一篇：[ToolTip Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/ToolTip-Tutorial)
