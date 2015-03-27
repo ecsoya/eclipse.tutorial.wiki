@@ -1,6 +1,6 @@
 `Menu`大致可以分为三类，一是窗口的菜单栏`（SWT.BAR）`，二是右键上下文菜单`（SWT.POP_UP）`，三是下拉菜单或子菜单`（SWT.DROP_DOWN）`。
 
-下面是一段Menu的示例：
+下面是一段`Menu`的示例：
 
 		Display display = new Display();
 		Shell shell = new Shell(display);
@@ -21,7 +21,7 @@
 		fileItem.setImage(image);
 
 		// Drop_Down menu will be set as submenu for File menu.
-		Menu fileItemMenu = new Menu(shell, SWT.DROP_DOWN);
+		Menu fileItemMenu = new Menu(shell, SWT.DROP_DOWN); // Menu fileItemMenu = new Menu(fileItem);
 		new MenuItem(fileItemMenu, SWT.PUSH).setText("Open...");
 		new MenuItem(fileItemMenu, SWT.PUSH).setText("Exit");
 		fileItem.setMenu(fileItemMenu);
@@ -72,10 +72,54 @@
 		image.dispose();
 		display.dispose();
 
-如图一是Shell的菜单栏：
+如图一是`Shell`的菜单栏：
 
 **[[images/image_swt_menu1.png]]**
 
 如图二是右键上下文菜单：
 
 **[[images/image_swt_menu2.png]]**
+
+### Menu
+
+1. `只有Shell能添加MenuBar，并且Menu的style必须是SWT.BAR。`
+
+        Menu menuBar = new Menu(shell, SWT.BAR);
+        shell.setMenuBar(menuBar);
+
+2. `所有的Control都能添加ContextMenu，并且Menu的style必须是SWT.POP_UP。`
+
+        Menu contetxMenu = new Menu(control, SWT.POP_UP);
+        control.setMenu(contextMenu);
+
+3. `如果Menu设置了SWT.NO_RADIO_GROUP属性，则所有的SWT.RADIO菜单会各自为组，否则，所有的SWT.RADIO菜单同为一组，只有一个会被选中。`
+
+### MenuItem
+
+1. SWT.CASCADE：`能拥有子菜单，并且子菜单的style必须为SWT.DROP_DOWN。`
+2. SWT.PUSH：`普通菜单。`
+3. SWT.CHECK：`多选项菜单。`
+4. SWT.RADIO：`单选项菜单。`
+5. SWT.SEPARATOR：`分割线，也用来对MenuItem进行分组。`
+6. setText()：`设置显示的文本，若文本中含有“&”符号，则“&”符号之后的第一个字母会被设为快捷键。`
+
+    menuItem.setText("&File");
+
+    相当于设置：
+
+    menuItem.setText("File");
+    menuItem.setAccelerator('F');
+
+    "File"菜单可用“Alt + F”快捷打开。
+7. `setAccelerator()：设置快捷键。`
+
+***
+参考资料：
+  * [Menu snippets](http://www.eclipse.org/swt/snippets/#menu)
+  * [SWT Example: ControlExample](http://www.eclipse.org/swt/examples.php)
+  * [Sample code and further information](http://www.eclipse.org/swt/)
+
+***
+
+上一篇：[ExpandBar Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/ExpandBar-Tutorial)
+下一篇：[Sash Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Sash-Tutorial)
