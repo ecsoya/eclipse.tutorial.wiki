@@ -88,7 +88,7 @@
 
 ***
 参考资料：
-  * [Tray, TrayItem snippets snippet](http://www.eclipse.org/swt/snippets/#tray)
+  * [Tray, TrayItem snippets](http://www.eclipse.org/swt/snippets/#tray)
   * [Sample code and further information](http://www.eclipse.org/swt/)
 
 ***
