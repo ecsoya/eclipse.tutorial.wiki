@@ -31,6 +31,8 @@
         * [Canvas Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Canvas-Tutorial)
         * [Group Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Group-Tutorial)
         * [TabFolder Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/TabFolder-Tutorial)
+    * [Shell Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Shell-Tutorial)
+    * [Display Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Display-Tutorial)
     * [SWT Custom Widgets Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/SWT-Custom-Widgets-Tutorial)
         * [CCombo Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/CCombo-Tutorial)
         * [CTabFolder Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/CTabFolder-Tutorial)
