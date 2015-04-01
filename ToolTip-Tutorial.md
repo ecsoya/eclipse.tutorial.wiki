@@ -101,7 +101,9 @@
 
 **1. 创建**
 
-    ToolTip toolTip = new ToolTip(shell, SWT.BALLON);
+`SWT.BALLOON为气泡状的，默认为普通的。`
+
+    ToolTip toolTip = new ToolTip(shell, SWT.BALLOON);
 
 **2. 添加图片** 
 
@@ -125,3 +127,13 @@
 
     toolTip.setVisible(true|false);
 
+***
+参考资料：
+  * [Tool Tips snippets](http://www.eclipse.org/swt/snippets/#tooltips)
+  * [SWT Example: ControlExample](http://www.eclipse.org/swt/examples.php)
+  * [Sample code and further information](http://www.eclipse.org/swt/)
+
+***
+
+上一篇：[Sash Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Sash-Tutorial)
+下一篇：[Tray Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Tray-Tutorial)
