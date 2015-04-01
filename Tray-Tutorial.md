@@ -1,4 +1,4 @@
-Tray和TrayItem是指在任务栏上的能代表程序的图标，和前面提到的[TaskBar](https://github.com/ecsoya/eclipse.tutorial/wiki/TaskBar-Tutorial)类似。比如我们常见的QQ，Skype等程序运行之后，在屏幕的右下角会有一个图标。
+`Tray`和`TrayItem`是指在任务栏上的能代表程序的图标，和前面提到的[TaskBar](https://github.com/ecsoya/eclipse.tutorial/wiki/TaskBar-Tutorial)类似。比如我们常见的`QQ，Skype`等程序运行之后，在屏幕的右下角会有一个图标。
 
 先看一个示例吧：
 
@@ -83,3 +83,15 @@ Tray和TrayItem是指在任务栏上的能代表程序的图标，和前面提�
 		}
 		image.dispose();
 		display.dispose();
+
+运行此段代码，会在TaskBar上出现一个图标，双击会出现ToolTip，右键点击会出现菜单。
+
+***
+参考资料：
+  * [Tray, TrayItem snippets snippet](http://www.eclipse.org/swt/snippets/#tray)
+  * [Sample code and further information](http://www.eclipse.org/swt/)
+
+***
+
+上一篇：[ToolTip Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/ToolTip-Tutorial)
+下一篇：[Link Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Link-Tutorial)
