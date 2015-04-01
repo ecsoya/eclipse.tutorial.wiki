@@ -20,7 +20,9 @@ TaskBar是系统任务栏，一般情况下，程序运行起来之后，在系�
   * `item.setProgressState(SWT.PAUSED);` **[[images/image_swt_taskbar_paused.png]]**
 
 注意：
+
 1. `overlayImage和overlayText只能设置一个，并且，overlayText也不要太长，地方就那么点，太长了也显示不了。`
+
 2. `ProgressState：可选项有5个`，
   * `SWT.NORMAL，SWT.ERROR和SWT.PAUSED是和setProgress()配合使用的。`
   * `SWT.DEFAULT：默认值，一般不会显示进度。`
