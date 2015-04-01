@@ -1,4 +1,4 @@
-SWT中，ToolTip有两种，一种是直接给控件（Control或Item）设置ToolTipText，另一种是调用org.eclipse.swt.widgets.ToolTip控件。
+`SWT`中，`ToolTip`有两种，一种是直接给控件`（Control或Item）`设置`ToolTipText`，另一种是调用`org.eclipse.swt.widgets.ToolTip`控件。
 
 先看一段示例：
 
@@ -92,4 +92,36 @@ SWT中，ToolTip有两种，一种是直接给控件（Control或Item）设置To
 如图三，气泡状的ToolTip控件：
 
 **[[images/image_swt_tooltip3.png]]**
+
+### 控件的设置ToolTip设置
+
+调用setToolTipText()方法，当鼠标移动到控件上时，自动显示ToolTip，并且会自动销毁。
+
+### ToolTip控件
+
+**1. 创建**
+
+    ToolTip toolTip = new ToolTip(shell, SWT.BALLON);
+
+**2. 添加图片** 
+
+`SWT.ICON_ERROR，SWT.ICON_INFORMATION和SWT.ICON_WARNING三选一。`
+
+    ToolTip toolTip = new ToolTip(shell, SWT.BALLON | SWT.ICON_ERROR);
+
+**3. 添加信息（Message）**
+
+    toolTip.setMessage("Your message.");
+
+**4. 添加标题（Text）**
+
+    toolTip.setText("Your ToolTip Title.");
+
+**5. 设置自动隐藏（autoHide），默认为true。**
+
+    toolTip.setAutoHide(false);
+
+**6. 打开或关闭**
+
+    toolTip.setVisible(true|false);
 
