@@ -1,4 +1,4 @@
-浏览器（Browser）是SWT中的一个非常重要的组件，但其实它只是一个壳，它调用了各个系统中的默认的浏览器（如Windows IE，Linux Mozilla Firefox 和 Mac Safari）的实现方法，也就是说，如果系统中没有安装浏览器，SWT的Browser也将不能用。
+浏览器`（Browser）`是`SWT`中的一个非常重要的组件，但其实它只是一个壳，它调用了各个系统中的默认的浏览器`（如Windows IE，Linux Mozilla Firefox 和 Mac Safari）`的实现方法，也就是说，如果系统中没有安装浏览器，`SWT`的`Browser`也将不能用。
 
 先看一段简单的示例：
 
@@ -30,7 +30,7 @@
 		}
 		display.dispose();
 
-此段代码在Windows下如图：
+此段代码在`Windows`下如图：
 
 **[[images/image_swt_browser.png]]**
 
