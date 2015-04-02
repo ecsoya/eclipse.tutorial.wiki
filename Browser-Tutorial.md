@@ -34,3 +34,21 @@
 
 **[[images/image_swt_browser.png]]**
 
+### 常用方法
+
+1. `setUrl()：设置URL。`
+2. `setText()：设置HTML文本。`
+3. `back()：回退。`
+4. `forward()：向前。`
+5. `stop()：停止。`
+6. `refresh()：刷新。`
+
+***
+参考资料：
+  * [Browser snippets](http://www.eclipse.org/swt/snippets/#browser)
+  * [Sample code and further information](http://www.eclipse.org/swt/)
+
+***
+
+上一篇：[Link Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Link-Tutorial)
+下一篇：[Dialog Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Browser-Tutorial)
