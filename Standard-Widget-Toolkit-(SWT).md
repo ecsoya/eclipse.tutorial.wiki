@@ -84,6 +84,7 @@ So easy? 没错，赶紧试试上面的Hello World吧！
 * [SWT Examples](http://www.eclipse.org/swt/examples.php)
 * [Implementation Strategy for Java™ Natives](http://www.eclipse.org/articles/Article-SWT-Design-1/SWT-Design-1.html)
 * [Managing Operating System Resources](http://www.eclipse.org/articles/swt-design-2/swt-design-2.html)
+* [The SWT FAQ](https://www.eclipse.org/swt/faq.php)
 
 ***
 
