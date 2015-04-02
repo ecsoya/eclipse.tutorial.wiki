@@ -43,3 +43,12 @@
     setOrientation(SWT.LEFT_TO_RIGHT|SWT.RIGHT_TO_LEFT);
 
 在默认情况下，所有的控件的内容（文本，图片等）都是从左至右（`SWT.LEFT_TO_RIGHT`）排列的，也可以根据需要设定为从右至左（`SWT.RIGHT_TO_LEFT`），但你要注意，设置为从右至左之后，所有的`Alignment`属性设置都会相反。
+
+***
+参考资料：
+  * [Sample code and further information](http://www.eclipse.org/swt/)
+
+***
+
+上一篇：[Dialog Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Dialog-Tutorial)
+下一篇：[Components Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Components-Tutorial)
