@@ -1,0 +1,1 @@
+Composite是SWT中最常用的一个容器，子控件一般情况下都会由设置的[Layout](https://github.com/ecsoya/eclipse.tutorial/wiki/Layouts-Tutorial)来分配空间。
