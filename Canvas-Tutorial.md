@@ -41,7 +41,20 @@
 
 ### Canvas支持的特殊的style。
 
-1. SWT.NO_BACKGROUND：
-2. SWT.NO_REDRAW_RESIZE：
-3. SWT.NO_MERGE_PAINTS：
-4. 
+1. **SWT.NO_BACKGROUND**：不支持背景色，一般情况下，Canvas在绘制的时候会先设置自己的背景色（通过setBackground()方法设置的颜色），然后再调用paintEvent事件的GC去画里面的东西，如果在调用GC去画东西的时候，又设置了新的背景色，则整个Canvas会有一个闪的画面，如果设置了这个属性，Canvas便不再支持通过setBackground()方法设置的背景色。
+2. **SWT.NO_REDRAW_RESIZE**：在默认的情况下，当Canvas的大小改变的时候，paint事件将被触发，而整个Canvas界面将被重画，如果设置了这个属性，则只是重画改变了的那部分区域，没有改变的将会忽略，从而节省时间。这个属性对画那些固定了位置和大小的图形的时候比较有效。
+3. **SWT.NO_MERGE_PAINTS**：一般情况下，如果控件的很多个区域需要重新绘制的时候（dirty），SWT会将这些区域合并成一个，然后重新绘制一遍即可，如果设置了这个属性，则每一个区域都要重新绘制一遍。
+
+### Graphics
+
+所有的绘制工具都包含在`org.eclipse.swt.graphics`包中，其中，最重要的便是`org.eclipse.swt.graphics.GC`。关于GC的详细信息，请参考[Introduction to SWT Graphics](http://eclipse.org/articles/Article-SWT-graphics/SWT_graphics.html)
+
+***
+参考资料：
+  * [Canvas snippets](http://www.eclipse.org/swt/snippets/#canvas)
+  * [Sample code and further information](http://www.eclipse.org/swt/)
+
+***
+
+上一篇：[Composite Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Composite-Tutorial)
+下一篇：[Group Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Group-Tutorial)
