@@ -1,4 +1,4 @@
-容器（Components），顾名思义就是可以添加子控件的控件。SWT中最常用的容器有以下几个：
+容器`（Components）`，顾名思义就是可以添加子控件的控件。`SWT`中最常用的容器有以下几个：
 
 1. [Composite](https://github.com/ecsoya/eclipse.tutorial/wiki/Composite-Tutorial) ：`最普遍的容器。`
 2. [Canvas](https://github.com/ecsoya/eclipse.tutorial/wiki/Canvas-Tutorial) ：`支持画图功能。`
