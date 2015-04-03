@@ -50,4 +50,21 @@ Shell在前面的章节中已经经常出现，想你也不太陌生了，它就
 
 **[[images/image_swt_shell_dialog_trim.png]]**
 
-### Modal Styles
+### Modality Styles
+
+1. **SWT.MODELESS**：`相对自由的窗口，所有的Shell之间不会锁死。默认为此。`
+2. **SWT.PRIMARY_MODAL**：`当前创建的Shell会把父Shell中创建的所有Shell锁死，只有当前的Shell关闭之后，其它的才能用。`
+3. **SWT.APPLICATION_MODAL**：`当前的Shell会把当前Display上所有的Shell都锁死。`
+4. **SWT.SYSTEM_MODAL**：`当前的Shell会把所有Display上的Shell都锁死。`
+
+_**注意**_：Modality Style的级别从上往下一个比一个高，但是不是所有的系统都支持这些特性。
+
+***
+参考资料：
+  * [Shell snippets](http://www.eclipse.org/swt/snippets/#shell)
+  * [Sample code and further information](http://www.eclipse.org/swt/)
+
+***
+
+上一篇：[Components Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Components-Tutorial)
+下一篇：[Display Tutorial](https://github.com/ecsoya/eclipse.tutorial/wiki/Display-Tutorial)
